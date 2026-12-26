@@ -35,7 +35,7 @@ export const BarterModal: React.FC<BarterModalProps> = ({
           <div className="pt-2 border-t border-[#1a110d]/20 flex items-center justify-between text-xs font-bold">
             <span className="flex items-center gap-1 text-[#6b4810]">
               <IconCoin className="w-4 h-4" />
-              {lang === 'pt-BR' ? `Judas pede: ${offer.askCoins}¢` : `Judas asks for: ${offer.askCoins}¢`}
+              {lang === 'pt-BR' ? `Judas te oferece: +${offer.askCoins}¢` : `Judas offers you: +${offer.askCoins}¢`}
             </span>
             <span className="px-2 py-0.5 rounded bg-[#2d1e17] text-[#ffd86b]">
               {t(offer.promise, lang)}
@@ -64,7 +64,7 @@ export const BarterModal: React.FC<BarterModalProps> = ({
               highlightAccept ? 'tutorial-target' : ''
             }`}
           >
-            {t(UI.acceptDeal, lang)} (-{offer.askCoins}¢)
+            {t(UI.acceptDeal, lang)} (+{offer.askCoins}¢)
           </button>
         </div>
       </div>

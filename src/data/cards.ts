@@ -12,6 +12,7 @@ export function getDeckBackUrl(kind: DeckBackKind): string {
 }
 
 export const CARDS: Record<string, CardDef> = {
+  // Characters
   isaac: {
     id: 'isaac',
     type: 'character',
@@ -52,6 +53,8 @@ export const CARDS: Record<string, CardDef> = {
       'pt-BR': 'Começa com Coração Mordido (Yum Heart) para prevenir dano.',
     },
   },
+
+  // Starting Eternal Items
   the_d6: {
     id: 'the_d6',
     type: 'starting_item',
@@ -88,10 +91,12 @@ export const CARDS: Record<string, CardDef> = {
     name: { en: 'Yum Heart', 'pt-BR': 'Coração Mordido' },
     keywords: ['eternal'],
     summary: {
-      en: 'Eternal. Tap (↷): Prevent the next 1 damage to a player or monster.',
-      'pt-BR': 'Eterno. Vire (↷): Previna o próximo 1 de dano em um jogador ou monstro.',
+      en: 'Eternal. Tap (↷): Prevent the next instance of damage a player or monster would take this turn. Recharges at the end of your turn.',
+      'pt-BR': 'Eterno. Vire (↷): Previne o próximo dano em um jogador ou monstro neste turno. Recarrega no fim do seu turno.',
     },
   },
+
+  // Treasures
   meat: {
     id: 'meat',
     type: 'treasure_passive',
@@ -115,8 +120,8 @@ export const CARDS: Record<string, CardDef> = {
     type: 'treasure_paid',
     name: { en: 'Battery Pack', 'pt-BR': 'Pacote de Baterias' },
     summary: {
-      en: 'Paid ($): Remove 2 counters to recharge every item a player controls — works even while tapped!',
-      'pt-BR': 'Pago ($): Remova 2 marcadores para recarregar todos os itens de um jogador — funciona mesmo virado!',
+      en: 'At the end of your turn, put a counter on this. Paid ($): Remove 2 counters to recharge every item a player controls.',
+      'pt-BR': 'No fim do seu turno, coloque 1 marcador aqui. Pago ($): Remova 2 marcadores para recarregar todos os itens de um jogador.',
     },
   },
   guppys_head: {
@@ -156,9 +161,26 @@ export const CARDS: Record<string, CardDef> = {
       'pt-BR': 'Vire (↷): Adicione 1 a qualquer rolagem de dado.',
     },
   },
-  cents_3: { id: 'cents_3', type: 'loot', name: { en: '3 Cents!', 'pt-BR': '3 centavos!' }, summary: { en: 'Gain 3¢.', 'pt-BR': 'Ganhe 3¢.' } },
-  cents_4: { id: 'cents_4', type: 'loot', name: { en: '4 Cents!', 'pt-BR': '4 centavos!' }, summary: { en: 'Gain 4¢.', 'pt-BR': 'Ganhe 4¢.' } },
-  cents_5: { id: 'cents_5', type: 'loot', name: { en: 'A Nickel!', 'pt-BR': '5 centavos!' }, summary: { en: 'Gain 5¢.', 'pt-BR': 'Ganhe 5¢.' } },
+
+  // Loot & Trinkets
+  cents_3: {
+    id: 'cents_3',
+    type: 'loot',
+    name: { en: '3 Cents!', 'pt-BR': '3 centavos!' },
+    summary: { en: 'Gain 3¢.', 'pt-BR': 'Ganhe 3¢.' },
+  },
+  cents_4: {
+    id: 'cents_4',
+    type: 'loot',
+    name: { en: '4 Cents!', 'pt-BR': '4 centavos!' },
+    summary: { en: 'Gain 4¢.', 'pt-BR': 'Ganhe 4¢.' },
+  },
+  cents_5: {
+    id: 'cents_5',
+    type: 'loot',
+    name: { en: 'A Nickel!', 'pt-BR': '5 centavos!' },
+    summary: { en: 'Gain 5¢.', 'pt-BR': 'Ganhe 5¢.' },
+  },
   butter_bean: {
     id: 'butter_bean',
     type: 'loot',
@@ -172,44 +194,119 @@ export const CARDS: Record<string, CardDef> = {
     id: 'bomb',
     type: 'loot',
     name: { en: 'Bomb!', 'pt-BR': 'Bomba!' },
-    summary: { en: 'Deal 1 damage to a monster or player.', 'pt-BR': 'Cause 1 de dano em um monstro ou jogador.' },
+    summary: {
+      en: 'Deal 1 damage to a monster or player.',
+      'pt-BR': 'Cause 1 de dano em um monstro ou jogador.',
+    },
   },
-  lil_battery: { id: 'lil_battery', type: 'loot', name: { en: 'Lil Battery', 'pt-BR': 'Bateria pequena' }, summary: { en: 'Recharge an item.', 'pt-BR': 'Recarregue um item.' } },
-  dice_shard: { id: 'dice_shard', type: 'loot', name: { en: 'Dice Shard', 'pt-BR': 'Fragmento de dado' }, summary: { en: 'Reroll any dice roll.', 'pt-BR': 'Rerole qualquer rolagem de dado.' } },
+  lil_battery: {
+    id: 'lil_battery',
+    type: 'loot',
+    name: { en: 'Lil Battery', 'pt-BR': 'Bateria pequena' },
+    summary: { en: 'Recharge an item.', 'pt-BR': 'Recarregue um item.' },
+  },
+  dice_shard: {
+    id: 'dice_shard',
+    type: 'loot',
+    name: { en: 'Dice Shard', 'pt-BR': 'Fragmento de dado' },
+    summary: { en: 'Reroll any dice roll.', 'pt-BR': 'Rerole qualquer rolagem de dado.' },
+  },
   soul_heart: {
     id: 'soul_heart',
     type: 'loot',
     name: { en: 'Soul Heart', 'pt-BR': 'Coração da alma' },
-    summary: { en: 'Prevent the next 1 damage a player would take this turn.', 'pt-BR': 'Previna o próximo 1 de dano que um jogador sofreria neste turno.' },
+    summary: {
+      en: 'Prevent the next 1 damage a player would take this turn.',
+      'pt-BR': 'Previna o próximo 1 de dano que um jogador sofreria neste turno.',
+    },
   },
-  the_lost_soul: { id: 'the_lost_soul', type: 'loot', name: { en: 'The Lost Soul', 'pt-BR': 'Alma Perdida' }, souls: 1, summary: { en: 'When played, becomes a Soul immediately.', 'pt-BR': 'Quando jogada, vira uma Alma imediatamente.' } },
+  the_lost_soul: {
+    id: 'the_lost_soul',
+    type: 'loot',
+    name: { en: 'The Lost Soul', 'pt-BR': 'Alma Perdida' },
+    souls: 1,
+    summary: {
+      en: 'When played, becomes a Soul immediately.',
+      'pt-BR': 'Quando jogada, vira uma Alma imediatamente.',
+    },
+  },
   counterfeit_penny: {
     id: 'counterfeit_penny',
     type: 'trinket',
     name: { en: 'Counterfeit Penny', 'pt-BR': 'Moeda falsificada' },
     keywords: ['trinket'],
-    summary: { en: 'Trinket: Enters play as a passive item. Whenever you gain ¢, gain +1¢.', 'pt-BR': 'Trinket: Entra em jogo como item passivo. Sempre que ganhar ¢, ganhe +1¢.' },
+    summary: {
+      en: 'Trinket: Enters play as a passive item. Whenever you gain ¢, gain +1¢.',
+      'pt-BR': 'Trinket: Entra em jogo como item passivo. Sempre que ganhar ¢, ganhe +1¢.',
+    },
   },
   guppys_hairball: {
     id: 'guppys_hairball',
     type: 'trinket',
     name: { en: "Guppy's Hairball", 'pt-BR': 'Bola de pelo do guppy' },
     keywords: ['trinket', 'guppy'],
-    summary: { en: 'Trinket + Guppy: Enters play as a Guppy item (counts toward Soul of Guppy!).', 'pt-BR': 'Trinket + Guppy: Entra em jogo como item Guppy (conta para a Alma do Guppy!).' },
+    summary: {
+      en: 'Trinket + Guppy: Enters play as a Guppy item (counts toward Soul of Guppy!).',
+      'pt-BR': 'Trinket + Guppy: Entra em jogo como item Guppy (conta para a Alma do Guppy!).',
+    },
   },
-  fly: { id: 'fly', type: 'monster', name: { en: 'Fly', 'pt-BR': 'Mosca' }, stats: { hp: 1, evasion: 2, attack: 1 }, summary: { en: 'Easy 1 HP monster. Reward: 1¢.', 'pt-BR': 'Monstro fácil de 1 HP. Recompensa: 1¢.' } },
-  gaper: { id: 'gaper', type: 'monster', name: { en: 'Gaper', 'pt-BR': 'Gaper' }, stats: { hp: 2, evasion: 4, attack: 1 }, summary: { en: '2 HP, hit on 4+. Reward: 3¢.', 'pt-BR': '2 HP, acerta com 4+. Recompensa: 3¢.' } },
-  big_spider: { id: 'big_spider', type: 'monster', name: { en: 'Big Spider', 'pt-BR': 'Aranha Grande' }, stats: { hp: 3, evasion: 4, attack: 1 }, summary: { en: '3 HP, hit on 4+. Reward: Loot 1.', 'pt-BR': '3 HP, acerta com 4+. Recompensa: 1 Loot.' } },
-  monstro: { id: 'monstro', type: 'boss', name: { en: 'Monstro', 'pt-BR': 'Monstro' }, stats: { hp: 4, evasion: 4, attack: 1 }, souls: 1, summary: { en: 'Boss! Worth 1 Soul and 6¢.', 'pt-BR': 'Chefe! Vale 1 Alma e 6¢.' } },
-  duke_of_flies: { id: 'duke_of_flies', type: 'boss', name: { en: 'Duke of Flies', 'pt-BR': 'O Duque das Moscas' }, stats: { hp: 4, evasion: 3, attack: 1 }, souls: 1, summary: { en: 'Boss! Worth 1 Soul and Loot 2.', 'pt-BR': 'Chefe! Vale 1 Alma e 2 Loots.' } },
+
+  // Monsters & Bosses
+  fly: {
+    id: 'fly',
+    type: 'monster',
+    name: { en: 'Fly', 'pt-BR': 'Mosca' },
+    stats: { hp: 1, evasion: 2, attack: 1 },
+    summary: { en: 'Easy 1 HP monster. Reward: 1¢.', 'pt-BR': 'Monstro fácil de 1 HP. Recompensa: 1¢.' },
+  },
+  gaper: {
+    id: 'gaper',
+    type: 'monster',
+    name: { en: 'Gaper', 'pt-BR': 'Gaper' },
+    stats: { hp: 2, evasion: 4, attack: 1 },
+    summary: {
+      en: '2 HP, hit on 4+. If killed on a roll of 6, you must attack the Monster Deck again. Reward: 3¢.',
+      'pt-BR': '2 HP, acerta com 4+. Se morrer em um 6, você deve atacar o Deck de Monstros de novo. Recompensa: 3¢.',
+    },
+  },
+  big_spider: {
+    id: 'big_spider',
+    type: 'monster',
+    name: { en: 'Big Spider', 'pt-BR': 'Aranha Grande' },
+    stats: { hp: 3, evasion: 4, attack: 1 },
+    summary: {
+      en: '3 HP, hit on 4+. When this dies, the active player may attack the Monster Deck an additional time. Reward: Loot 1.',
+      'pt-BR': '3 HP, acerta com 4+. Quando morre, você pode atacar o Deck de Monstros mais uma vez. Recompensa: 1 Loot.',
+    },
+  },
+  monstro: {
+    id: 'monstro',
+    type: 'boss',
+    name: { en: 'Monstro', 'pt-BR': 'Monstro' },
+    stats: { hp: 4, evasion: 4, attack: 1 },
+    souls: 1,
+    summary: { en: 'Boss! 4 HP, hit on 4+. Reward: 6¢ and 1 Soul.', 'pt-BR': 'Chefe! 4 HP, acerta com 4+. Recompensa: 6¢ e 1 Alma.' },
+  },
+  duke_of_flies: {
+    id: 'duke_of_flies',
+    type: 'boss',
+    name: { en: 'The Duke of Flies', 'pt-BR': 'O Duque das Moscas' },
+    stats: { hp: 4, evasion: 3, attack: 1 },
+    souls: 1,
+    summary: {
+      en: 'Boss! 4 HP, hit on 3+. Whenever it would take damage, roll: on 1, prevent it. Reward: Loot 2 and 1 Soul.',
+      'pt-BR': 'Chefe! 4 HP, acerta com 3+. Ao levar dano, role o dado: no 1, previne o dano. Recompensa: 2 Loots e 1 Alma.',
+    },
+  },
   delirium_indomitable: {
     id: 'delirium_indomitable',
     type: 'boss',
     name: { en: 'Dogma', 'pt-BR': 'Dogma' },
-    keywords: ['indomitable'],
-    stats: { hp: 4, evasion: 4, attack: 2 },
-    souls: 1,
-    summary: { en: 'Indomitable Boss — expands Monster Slots by +1 permanently instead of covering!', 'pt-BR': 'Chefe Indomável — abre +1 espaço de monstro permanente em vez de cobrir outro!' },
+    stats: { hp: 4, evasion: 3, attack: 3 },
+    summary: {
+      en: 'Boss! 4 HP, hit on 3+, 3 ATK. When attacked, discards all other monsters. Reward: +2 Treasure.',
+      'pt-BR': 'Chefe! 4 HP, acerta com 3+, 3 ATQ. Ao ser atacado, descarta os outros monstros. Recompensa: +2 Tesouros.',
+    },
   },
   moms_heart: {
     id: 'moms_heart',
@@ -217,22 +314,96 @@ export const CARDS: Record<string, CardDef> = {
     name: { en: 'Mom!', 'pt-BR': 'Mamãe!' },
     stats: { hp: 5, evasion: 4, attack: 2 },
     souls: 2,
-    summary: { en: 'Epic Boss! Worth 2 Souls on 1 card + 1 Treasure.', 'pt-BR': 'Chefe Épico! Vale 2 Almas em 1 carta + 1 Tesouro.' },
+    summary: {
+      en: 'Epic Boss! Worth 2 Souls on 1 card + 1 Treasure.',
+      'pt-BR': 'Chefe Épico! Vale 2 Almas em 1 carta + 1 Tesouro.',
+    },
   },
-  troll_bombs: { id: 'troll_bombs', type: 'event', name: { en: 'Troll Bombs!', 'pt-BR': 'Bombas Troll!' }, summary: { en: 'Event: Take 2 damage! Goes straight to discard.', 'pt-BR': 'Evento: Sofra 2 de dano! Vai direto para o descarte.' } },
+
+  // Events & Curses
+  troll_bombs: {
+    id: 'troll_bombs',
+    type: 'event',
+    name: { en: 'Troll Bombs!', 'pt-BR': 'Bombas Troll!' },
+    summary: {
+      en: 'Event: Take 2 damage! Goes straight to discard.',
+      'pt-BR': 'Evento: Sofra 2 de dano! Vai direto para o descarte.',
+    },
+  },
   curse_of_greed: {
     id: 'curse_of_greed',
     type: 'curse',
     name: { en: 'Curse of Greed', 'pt-BR': 'Maldição da Ganância' },
     keywords: ['curse'],
-    summary: { en: 'Curse: Give to any player. They lose 4¢ at the end of their turn until they die.', 'pt-BR': 'Maldição: Escolha um jogador. Ele perde 4¢ no fim do turno até morrer.' },
+    summary: {
+      en: 'Curse: Give to any player. They lose 4¢ at the end of their turn until they die.',
+      'pt-BR': 'Maldição: Escolha um jogador. Ele perde 4¢ no fim do turno até morrer.',
+    },
   },
-  ambush_fly: { id: 'ambush_fly', type: 'event', name: { en: 'Ambush!', 'pt-BR': 'A Emboscada' }, keywords: ['ambush'], summary: { en: 'Forces extra attacks before you can end your turn!', 'pt-BR': 'Força ataques extras antes de poder encerrar o turno!' } },
-  isaacs_blessing: { id: 'isaacs_blessing', type: 'room', name: { en: "Isaac's Blessing", 'pt-BR': 'Bênção do Isaac' }, isHorizontal: true, summary: { en: 'Room: Whenever any player rolls a 1 or 6, they may reroll it.', 'pt-BR': 'Sala: Sempre que alguém rolar 1 ou 6, pode rerolar.' } },
-  eternal_chest_room: { id: 'eternal_chest_room', type: 'room', name: { en: 'Eternal Chest', 'pt-BR': 'Baú Eterno' }, isHorizontal: true, summary: { en: 'Room ($): Discard 1 loot card and roll for coins or a free Treasure!', 'pt-BR': 'Sala ($): Descarte 1 carta de loot e role o dado por moedas ou +1 Tesouro!' } },
-  soul_of_guppy: { id: 'soul_of_guppy', type: 'bonus_soul', name: { en: 'Soul of Guppy', 'pt-BR': 'Alma do Guppy' }, souls: 1, summary: { en: 'Bonus Soul: First player with 2+ Guppy items claims this.', 'pt-BR': 'Alma Bônus: Primeiro jogador com 2+ itens Guppy ganha esta alma.' } },
-  soul_of_greed: { id: 'soul_of_greed', type: 'bonus_soul', name: { en: 'Soul of Greed', 'pt-BR': 'Alma da Ganância' }, souls: 1, summary: { en: 'Bonus Soul: First player to reach 25¢ claims this.', 'pt-BR': 'Alma Bônus: Primeiro jogador a juntar 25¢ ganha esta alma.' } },
-  soul_of_gluttony: { id: 'soul_of_gluttony', type: 'bonus_soul', name: { en: 'Soul of Gluttony', 'pt-BR': 'Alma da Gula' }, souls: 1, summary: { en: 'Bonus Soul: First player with 10+ loot cards in hand claims this.', 'pt-BR': 'Alma Bônus: Primeiro jogador com 10+ cartas na mão ganha esta alma.' } },
+  ambush_fly: {
+    id: 'ambush_fly',
+    type: 'event',
+    name: { en: 'Ambush!', 'pt-BR': 'A Emboscada' },
+    keywords: ['ambush'],
+    summary: {
+      en: 'Forces extra attacks before you can end your turn!',
+      'pt-BR': 'Força ataques extras antes de poder encerrar o turno!',
+    },
+  },
+
+  // Rooms (Horizontal cards!)
+  isaacs_blessing: {
+    id: 'isaacs_blessing',
+    type: 'room',
+    name: { en: "Isaac's Blessing", 'pt-BR': 'Bênção do Isaac' },
+    isHorizontal: true,
+    summary: {
+      en: 'Room: Whenever any player rolls a 1 or 6, they may reroll it.',
+      'pt-BR': 'Sala: Sempre que alguém rolar 1 ou 6, pode rerolar.',
+    },
+  },
+  eternal_chest_room: {
+    id: 'eternal_chest_room',
+    type: 'room',
+    name: { en: 'Eternal Chest', 'pt-BR': 'Baú Eterno' },
+    isHorizontal: true,
+    summary: {
+      en: 'Room ($): Discard 1 loot card and roll for coins or a free Treasure!',
+      'pt-BR': 'Sala ($): Descarte 1 carta de loot e role o dado por moedas ou +1 Tesouro!',
+    },
+  },
+
+  // Bonus Souls
+  soul_of_guppy: {
+    id: 'soul_of_guppy',
+    type: 'bonus_soul',
+    name: { en: 'Soul of Guppy', 'pt-BR': 'Alma do Guppy' },
+    souls: 1,
+    summary: {
+      en: 'Bonus Soul: First player with 2+ Guppy items claims this.',
+      'pt-BR': 'Alma Bônus: Primeiro jogador com 2+ itens Guppy ganha esta alma.',
+    },
+  },
+  soul_of_greed: {
+    id: 'soul_of_greed',
+    type: 'bonus_soul',
+    name: { en: 'Soul of Greed', 'pt-BR': 'Alma da Ganância' },
+    souls: 1,
+    summary: {
+      en: 'Bonus Soul: First player to reach 25¢ claims this.',
+      'pt-BR': 'Alma Bônus: Primeiro jogador a juntar 25¢ ganha esta alma.',
+    },
+  },
+  soul_of_gluttony: {
+    id: 'soul_of_gluttony',
+    type: 'bonus_soul',
+    name: { en: 'Soul of Gluttony', 'pt-BR': 'Alma da Gula' },
+    souls: 1,
+    summary: {
+      en: 'Bonus Soul: First player with 10+ loot cards in hand claims this.',
+      'pt-BR': 'Alma Bônus: Primeiro jogador com 10+ cartas na mão ganha esta alma.',
+    },
+  },
 };
 
 export function getCard(cardId: string): CardDef {

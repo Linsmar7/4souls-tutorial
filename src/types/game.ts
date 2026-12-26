@@ -50,7 +50,7 @@ export interface CardDef {
   summary: BiText;
   souls?: number;
   keywords?: Keyword[];
-  isHorizontal?: boolean;
+  isHorizontal?: boolean; // Rooms are landscape
 }
 
 export interface CardInstance {
@@ -63,7 +63,7 @@ export interface CardInstance {
 
 export interface MonsterSlot {
   slotIndex: number;
-  cards: CardInstance[];
+  cards: CardInstance[]; // Topmost = cards[cards.length - 1]
   indomitableExpanded?: boolean;
 }
 
@@ -75,14 +75,14 @@ export interface SeatState {
   items: CardInstance[];
   curses: CardInstance[];
   souls: CardInstance[];
-  hand: CardInstance[];
+  hand: CardInstance[]; // Hidden count for bots, real cards for human
   coins: number;
   hp: number;
   maxHp: number;
   attack: number;
   lootPlaysLeft: number;
   deadThisTurn: boolean;
-  speech?: BiText | null;
+  speech?: BiText | null; // Live tabletop speech bubble for bots
 }
 
 export type StackItemKind = 'loot' | 'ability' | 'dice_roll' | 'damage' | 'event';
@@ -161,7 +161,8 @@ export type MatchActionType =
   | 'CHOOSE_DEATH_PENALTY'
   | 'ACCEPT_BARTER'
   | 'DISCARD_ROOM'
-  | 'CLAIM_BONUS_SOUL';
+  | 'CLAIM_BONUS_SOUL'
+  | 'END_TURN';
 
 export type MatchStageId = 'setup' | 'turn_shop' | 'combat_stack' | 'tricks_death' | 'advanced' | 'victory';
 
@@ -174,7 +175,7 @@ export interface MatchStep {
   expectedAction: MatchActionType;
   expectedCardId?: string;
   expectedSlot?: number;
-  anchorId: string;
+  anchorId: string; // data-tutorial-id to point tooltip at
   preferredSide?: 'top' | 'bottom' | 'left' | 'right' | 'center';
-  ctaLabel?: BiText;
+  ctaLabel?: BiText; // For CONTINUE pauses
 }

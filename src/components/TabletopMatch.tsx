@@ -17,6 +17,7 @@ import { TutorialTooltip } from './TutorialTooltip';
 import {
   BookOpen,
   Dices,
+  FastForward,
   RefreshCw,
   RotateCcw,
   Skull,
@@ -52,6 +53,7 @@ const BotSeatPanel: React.FC<{
           : 'border-[#593c2a]'
       } ${highlighted ? 'tutorial-target' : ''}`}
     >
+      {/* Speech Bubble when bot reacts */}
       {seat.speech && (
         <div className="mb-2 rounded-xl bg-[#f5e7d3] border-2 border-[#140c08] px-2.5 py-1.5 text-[11px] font-isaac font-bold text-[#24150d] shadow-md animate-stack-in">
           💬 “{t(seat.speech, lang)}”
@@ -63,6 +65,7 @@ const BotSeatPanel: React.FC<{
           orientation === 'side' ? 'flex-col items-center gap-2' : 'flex-wrap items-center justify-between gap-3'
         }`}
       >
+        {/* Header & Stats */}
         <div className={`space-y-1 ${orientation === 'side' ? 'text-center w-full' : ''}`}>
           <div className="flex items-center justify-center sm:justify-start gap-1.5 flex-wrap">
             <span className="font-isaac font-bold text-xs sm:text-sm text-[#ffe3a3]">
@@ -88,6 +91,7 @@ const BotSeatPanel: React.FC<{
           </div>
         </div>
 
+        {/* Bot's Real Cards (Character + Eternal Item + Curses + Hidden Hand Backs) */}
         <div className="flex items-center justify-center gap-1.5 flex-wrap">
           <FourSoulsCard instance={seat.character} lang={lang} size="xxs" onInspect={onInspect} />
           {seat.items.map((item) => (
@@ -97,6 +101,7 @@ const BotSeatPanel: React.FC<{
             <FourSoulsCard key={curse.uid} instance={curse} lang={lang} size="xxs" onInspect={onInspect} />
           ))}
 
+          {/* Fanned hidden hand cards */}
           <div className="flex items-center -space-x-6 pl-1" title={`${seat.hand.length} cards`}>
             {seat.hand.slice(0, 3).map((c) => (
               <FourSoulsCard key={c.uid} lang={lang} size="xxs" faceDown="loot" />
@@ -174,12 +179,14 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
 
   return (
     <div className="max-w-[1520px] mx-auto px-2 sm:px-4 py-2.5 space-y-2.5 pb-16">
+      {/* Wrong-action toast */}
       {toast && (
         <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 animate-toast px-4 py-2 rounded-xl bg-[#9c252b] border-2 border-[#140c08] text-white font-isaac font-bold text-xs sm:text-sm shadow-xl">
           {toast}
         </div>
       )}
 
+      {/* Compact Stage Progress Strip */}
       <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 rounded-xl bg-[#1a110d]/85 border-2 border-[#3d291d] text-xs">
         <div className="flex items-center gap-1 overflow-x-auto">
           {STAGES.map((st) => {
@@ -216,7 +223,9 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
         </div>
       </div>
 
+      {/* ============ 4-PLAYER TABLETOP SIMULATOR SURFACE ============ */}
       <div className="tabletop-surface rounded-3xl border-[3px] border-[#140c08] shadow-2xl p-2.5 sm:p-4 space-y-3">
+        {/* TOP SEAT: JUDAS */}
         <div className="max-w-3xl mx-auto">
           <BotSeatPanel
             seat={board.seats.judas}
@@ -229,7 +238,9 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
           />
         </div>
 
+        {/* MIDDLE RING: CAIN (LEFT) | SHARED TABLETOP CENTER | MAGGY (RIGHT) */}
         <div className="grid xl:grid-cols-12 gap-3 items-center">
+          {/* LEFT SEAT: CAIN */}
           <div className="xl:col-span-2">
             <BotSeatPanel
               seat={board.seats.cain}
@@ -242,10 +253,12 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
             />
           </div>
 
+          {/* CENTER TABLETOP: SHOP, MONSTERS, ROOM, BONUS SOULS & LIVE STACK */}
           <div
             data-tutorial-id="center-table"
             className="xl:col-span-8 rounded-2xl bg-black/28 border-2 border-[#6b4d35] p-3 space-y-3"
           >
+            {/* Live LIFO Stack floats right in the center of the table when active */}
             <StackOverlay
               stack={board.stack}
               prioritySeat={board.prioritySeat}
@@ -254,7 +267,9 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
               highlightPass={spotlight === 'pass-priority-btn'}
             />
 
+            {/* Row 1: Shop + Monsters */}
             <div className="grid md:grid-cols-12 gap-3 items-start">
+              {/* Shop */}
               <div className="md:col-span-5 rounded-xl bg-black/28 border border-[#80603c]/60 p-2.5 space-y-2">
                 <span className="isaac-section-tag text-[11px] text-[#ffd86b] block">
                   {t(UI.shopZone, lang)}
@@ -284,6 +299,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
                 </div>
               </div>
 
+              {/* Monsters */}
               <div className="md:col-span-7 rounded-xl bg-black/32 border border-[#8c3636]/70 p-2.5 space-y-2">
                 <div className="flex items-center justify-between">
                   <span className="isaac-section-tag text-[11px] text-[#ff9e9e]">
@@ -343,7 +359,9 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
               </div>
             </div>
 
+            {/* Row 2: Active Room + Bonus Souls */}
             <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-white/10">
+              {/* Room */}
               <div className="flex items-center gap-2.5">
                 <div>
                   <span className="isaac-section-tag text-[10px] text-[#e0b889] block mb-1">
@@ -356,7 +374,13 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
                       size="xs"
                       tutorialId="room-slot"
                       highlighted={spotlight === 'room-slot'}
-                      actionBadge={spotlight === 'room-slot' ? '$' : undefined}
+                      actionBadge={
+                        spotlight === 'room-slot'
+                          ? board.roomSlot.cardId === 'isaacs_blessing'
+                            ? '↻ Reroll'
+                            : '$'
+                          : undefined
+                      }
                       onClick={() => dispatchAction('ACTIVATE_ROOM', board.roomSlot?.cardId)}
                       onInspect={(card, inst) => setInspected({ card, instance: inst })}
                     />
@@ -376,6 +400,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
                 )}
               </div>
 
+              {/* Bonus Souls */}
               <div>
                 <span className="isaac-section-tag text-[10px] text-[#9de6ff] block mb-1">
                   {t(UI.bonusSoulsZone, lang)}
@@ -406,6 +431,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
             </div>
           </div>
 
+          {/* RIGHT SEAT: MAGGY */}
           <div className="xl:col-span-2">
             <BotSeatPanel
               seat={board.seats.maggy}
@@ -419,6 +445,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
           </div>
         </div>
 
+        {/* BOTTOM SEAT: YOU (ISAAC) — PLAY AREA + ACTION CONTROLS + YOUR HAND */}
         <div
           className={`rounded-2xl p-3 border-2 transition-all bg-black/45 space-y-3 ${
             board.activeSeat === 'player'
@@ -426,10 +453,14 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
               : 'border-[#7a5b3e]'
           }`}
         >
+          {/* Player HUD + Turn Action Buttons */}
           <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-white/15">
             <div className="flex flex-wrap items-center gap-2">
               <span className="isaac-section-tag text-sm text-[#ffe3a3]">
                 {t(player.name, lang)}
+              </span>
+              <span className="px-2 py-0.5 rounded-full bg-[#3a281d] border border-[#e5b349]/50 text-[#ffe3a3] font-isaac font-bold text-[11px]">
+                {lang === 'pt-BR' ? `Rodada ${board.turnNumber}` : `Round ${board.turnNumber}`}
               </span>
               <span className="px-2 py-0.5 rounded-full bg-[#ffd24c] text-[#140c08] font-isaac font-bold text-[11px]">
                 {t(PHASE_LABELS[board.phase], lang)}
@@ -451,6 +482,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
               </div>
             </div>
 
+            {/* Direct Turn Action Buttons */}
             <div className="flex items-center gap-2 flex-wrap">
               <button
                 type="button"
@@ -477,10 +509,25 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
                 <Dices className="w-4 h-4" />
                 <span>{t(UI.rollAttackBtn, lang)}</span>
               </button>
+
+              <button
+                type="button"
+                data-tutorial-id="end-turn-btn"
+                onClick={() => dispatchAction('END_TURN')}
+                disabled={spotlight !== 'end-turn-btn'}
+                className={`fs-btn bg-[#e5b349] text-[#1a110d] px-3 py-1.5 rounded-xl text-xs flex items-center gap-1.5 ${
+                  spotlight === 'end-turn-btn' ? 'tutorial-target' : ''
+                }`}
+              >
+                <FastForward className="w-3.5 h-3.5" />
+                <span>{t(UI.endTurnBtn, lang)}</span>
+              </button>
             </div>
           </div>
 
+          {/* Your Board (Character + Items + Souls) AND Your Hand side-by-side */}
           <div className="grid lg:grid-cols-12 gap-3 items-end">
+            {/* Character, Items & Claimed Souls */}
             <div className="lg:col-span-7 flex flex-wrap items-center gap-2.5">
               <FourSoulsCard
                 instance={player.character}
@@ -549,6 +596,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
               )}
             </div>
 
+            {/* Loot Deck + Your Hand */}
             <div className="lg:col-span-5 lg:border-l lg:border-white/15 lg:pl-3">
               <span className="isaac-section-tag text-[11px] text-[#9ec9e0] block mb-1.5">
                 {t(UI.yourHand, lang)} ({player.hand.length}/10)
@@ -587,12 +635,14 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
         </div>
       </div>
 
+      {/* Latest Live Event Ticker (1-line subtle status at bottom) */}
       {board.logs[0] && (
         <div className="text-center text-xs text-[#d6c0a8] font-semibold">
           {t(board.logs[0].text, lang)}
         </div>
       )}
 
+      {/* ============ FLOATING ANCHORED TUTORIAL TOOLTIP ============ */}
       {currentStep && !board.activeBarter?.active && (
         <TutorialTooltip
           step={currentStep}
@@ -619,6 +669,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
         />
       )}
 
+      {/* ============ VICTORY MODAL (4 SOULS!) ============ */}
       {finished && (
         <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-4">
           <div className="parchment-panel rounded-3xl max-w-lg w-full p-6 sm:p-7 text-[#1a110d] text-center space-y-4">
@@ -649,6 +700,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
         </div>
       )}
 
+      {/* Barter Deal Modal */}
       <BarterModal
         offer={board.activeBarter}
         lang={lang}
@@ -663,6 +715,7 @@ export const TabletopMatch: React.FC<TabletopMatchProps> = ({
         }
       />
 
+      {/* Real Card Zoom Inspector */}
       <CardInspectorModal
         card={inspected?.card ?? null}
         instance={inspected?.instance}
