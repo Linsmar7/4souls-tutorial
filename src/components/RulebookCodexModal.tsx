@@ -7,6 +7,7 @@ import {
   RulebookChapter,
   RulebookListBlock,
 } from '../data/extendedRulebook';
+import { EXTENDED_RULEBOOK_CHAPTERS_PT_BR } from '../data/extendedRulebookPtBr';
 import { BookOpen, ExternalLink, Search, X } from 'lucide-react';
 
 interface RulebookCodexModalProps {
@@ -120,9 +121,11 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
   const [query, setQuery] = useState('');
   const scrollRef = useRef<HTMLDivElement>(null);
 
+  const chapters = lang === 'pt-BR' ? EXTENDED_RULEBOOK_CHAPTERS_PT_BR : EXTENDED_RULEBOOK_CHAPTERS;
+
   const filteredChapters = useMemo<RulebookChapter[]>(() => {
     const q = query.trim().toLowerCase();
-    return EXTENDED_RULEBOOK_CHAPTERS.filter((ch) => {
+    return chapters.filter((ch) => {
       if (selectedChapterId !== 'all' && ch.id !== selectedChapterId) return false;
       if (!q) return true;
       if (ch.title.toLowerCase().includes(q)) return true;
@@ -142,7 +145,7 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
         ),
       };
     });
-  }, [selectedChapterId, query]);
+  }, [chapters, selectedChapterId, query]);
 
   if (!open) return null;
 
@@ -167,13 +170,13 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
             <div className="min-w-0">
               <h2 className="isaac-section-tag text-base sm:text-xl leading-tight truncate">
                 {lang === 'pt-BR'
-                  ? 'Extended Rulebook — Texto Original Oficial'
+                  ? 'Extended Rulebook — Tradução Integral Oficial'
                   : 'Extended Rulebook — Official Original Text'}
               </h2>
               <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-[#3b2517] font-semibold">
                 <span>
                   {lang === 'pt-BR'
-                    ? 'Texto integral original (em inglês, sem interpretações) de'
+                    ? 'Tradução integral do texto oficial de'
                     : 'Verbatim original text from'}
                 </span>
                 <a
@@ -208,7 +211,7 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
               onChange={(e) => setQuery(e.target.value)}
               placeholder={
                 lang === 'pt-BR'
-                  ? 'Buscar no texto oficial (ex: heal, stack, priority, death, fizzle, eternal...)'
+                  ? 'Buscar no livro de regras (ex: pilha, prioridade, morte, curar, eterno...)'
                   : 'Search official rulebook text (e.g. heal, stack, priority, death, fizzle...)'
               }
               className="w-full pl-9 pr-3 py-1.5 rounded-xl border-2 border-[#1a110d] bg-[#f7efe4] text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-[#e5b349]"
@@ -223,10 +226,10 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
           >
             <option value="all">
               {lang === 'pt-BR'
-                ? `Todos os Capítulos (${EXTENDED_RULEBOOK_CHAPTERS.length})`
-                : `All Chapters (${EXTENDED_RULEBOOK_CHAPTERS.length})`}
+                ? `Todos os Capítulos (${chapters.length})`
+                : `All Chapters (${chapters.length})`}
             </option>
-            {EXTENDED_RULEBOOK_CHAPTERS.map((ch) => (
+            {chapters.map((ch) => (
               <option key={ch.id} value={ch.id}>
                 {ch.title}
               </option>
@@ -248,11 +251,11 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
               }`}
             >
               {lang === 'pt-BR'
-                ? `Todos os Capítulos (${EXTENDED_RULEBOOK_CHAPTERS.length})`
-                : `All Chapters (${EXTENDED_RULEBOOK_CHAPTERS.length})`}
+                ? `Todos os Capítulos (${chapters.length})`
+                : `All Chapters (${chapters.length})`}
             </button>
             <div className="border-t border-[#1a110d]/15 my-1" />
-            {EXTENDED_RULEBOOK_CHAPTERS.map((ch) => (
+            {chapters.map((ch) => (
               <button
                 key={ch.id}
                 type="button"
@@ -277,7 +280,7 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
                     {chapter.title}
                   </h3>
                   <span className="px-2 py-0.5 rounded bg-[#2b1f1a] text-[#ffd86b] text-[10px] font-bold uppercase shrink-0">
-                    OFFICIAL
+                    {lang === 'pt-BR' ? 'OFICIAL' : 'OFFICIAL'}
                   </span>
                 </div>
 
@@ -317,8 +320,8 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
         <div className="p-3 border-t-2 border-[#1a110d]/30 bg-[#c7ae93] flex items-center justify-between gap-2">
           <span className="text-[11px] font-semibold text-[#3b2517]">
             {lang === 'pt-BR'
-              ? `${EXTENDED_RULEBOOK_CHAPTERS.length} capítulos originais de foursouls.com/rules/extended-rulebook`
-              : `${EXTENDED_RULEBOOK_CHAPTERS.length} official chapters from foursouls.com/rules/extended-rulebook`}
+              ? `${chapters.length} capítulos traduzidos integralmente de foursouls.com/rules/extended-rulebook`
+              : `${chapters.length} official chapters from foursouls.com/rules/extended-rulebook`}
           </span>
           <button
             type="button"
