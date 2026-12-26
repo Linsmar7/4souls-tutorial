@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --fs-bg-dark: #231811;
+    --fs-brick-1: #3b2a1e;
+    --fs-brick-2: #2e2017;
+    --fs-brick-3: #493426;
+    --fs-parchment: #d6c0a8;
+    --fs-parchment-light: #e7d6c2;
+    --fs-parchment-dark: #bfa58a;
+    --fs-ink: #1a110d;
+    --fs-gold: #e5b349;
+    --fs-gold-dark: #9c6a1a;
+    --fs-silver: #c2ccd4;
+    --fs-loot: #7997a8;
+    --fs-monster: #8c2c2c;
+    --fs-curse: #5e2c6e;
+    --fs-soul: #8ce7ff;
+    --fs-blood: #b8292f;
+  }
+
+  body {
+    font-family: 'Nunito', system-ui, sans-serif;
+    background-color: var(--fs-bg-dark);
+    overflow-x: hidden;
+  }
+}
+
+/* Iconic Four Souls Basement Pixel-Brick Background */
+.basement-bg {
+  background-color: #261a12;
+  background-image:
+    radial-gradient(ellipse at 50% 35%, rgba(92, 65, 44, 0.25) 0%, rgba(18, 11, 7, 0.82) 85%),
+    linear-gradient(90deg, rgba(20, 13, 9, 0.48) 2px, transparent 2px),
+    linear-gradient(rgba(20, 13, 9, 0.48) 2px, transparent 2px),
+    repeating-linear-gradient(
+      0deg,
+      rgba(68, 48, 34, 0.32) 0px,
+      rgba(68, 48, 34, 0.32) 30px,
+      rgba(42, 29, 20, 0.36) 30px,
+      rgba(42, 29, 20, 0.36) 60px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(74, 52, 36, 0.28) 0px,
+      rgba(74, 52, 36, 0.28) 58px,
+      rgba(36, 24, 16, 0.3) 58px,
+      rgba(36, 24, 16, 0.3) 116px
+    );
+  background-size: 100% 100%, 60px 32px, 60px 32px, 120px 64px, 120px 64px;
+}
+
+/* Tabletop Dungeon Floor Surface */
+.tabletop-surface {
+  background-color: #34241a;
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(114, 84, 58, 0.38) 0%, rgba(34, 22, 15, 0.92) 82%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.08) 0px,
+      rgba(0, 0, 0, 0.08) 1px,
+      transparent 1px,
+      transparent 48px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.08) 0px,
+      rgba(0, 0, 0, 0.08) 1px,
+      transparent 1px,
+      transparent 48px
+    );
+}
+
+/* Four Souls Display Typography */
+.font-isaac {
+  font-family: 'Balsamiq Sans', cursive, sans-serif;
+}
+
+.font-flavor {
+  font-family: 'Patrick Hand', cursive, sans-serif;
+}
+
+.isaac-title {
+  font-family: 'Balsamiq Sans', cursive, sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  text-shadow:
+    -2px -2px 0 #140d09,
+     2px -2px 0 #140d09,
+    -2px  2px 0 #140d09,
+     2px  2px 0 #140d09,
+     0px  4px 0 #140d09,
+     0px  6px 12px rgba(0, 0, 0, 0.65);
+}
+
+.isaac-section-tag {
+  font-family: 'Balsamiq Sans', cursive, sans-serif;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -2px -2px 0 #140d09,
+     2px -2px 0 #140d09,
+    -2px  2px 0 #140d09,
+     2px  2px 0 #140d09,
+     0px  3px 0 #140d09;
+}
+
+/* Parchment Cardstock Panel (Matches foursouls.com rulebook boxes) */
+.parchment-panel {
+  background: linear-gradient(180deg, #decab3 0%, #cfb79d 100%);
+  border: 3px solid #1a110d;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 248, 236, 0.45),
+    inset 0 -3px 0 rgba(90, 62, 42, 0.25),
+    0 6px 0 rgba(16, 10, 7, 0.72),
+    0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.parchment-card {
+  background: linear-gradient(180deg, #ecdecb 0%, #dac4ab 100%);
+  border: 2.5px solid #1a110d;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 4px 0 rgba(16, 10, 7, 0.68);
+}
+
+/* Four Souls Button */
+.fs-btn {
+  font-family: 'Balsamiq Sans', cursive, sans-serif;
+  font-weight: 700;
+  border: 2.5px solid #1a110d;
+  box-shadow: 0 3px 0 #140d09, inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+}
+.fs-btn:hover:not(:disabled) {
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #140d09, inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+.fs-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #140d09;
+}
+.fs-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  filter: grayscale(0.35);
+}
+
+/* Tutorial Target Spotlight Pulse */
+@keyframes tutorialPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 3px #ffd24c, 0 0 18px 4px rgba(255, 210, 76, 0.72);
+  }
+  50% {
+    box-shadow: 0 0 0 5px #fff1a8, 0 0 28px 8px rgba(255, 210, 76, 0.95);
+  }
+}
+
+.tutorial-target {
+  animation: tutorialPulse 1.45s ease-in-out infinite;
+  position: relative;
+  z-index: 25;
+}
+
+/* Dice Roll Tumble */
+@keyframes diceTumble {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-18deg) scale(1.16); }
+  50% { transform: rotate(22deg) scale(0.95); }
+  75% { transform: rotate(-10deg) scale(1.1); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+.animate-dice {
+  animation: diceTumble 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes stackSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-14px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-stack-in {
+  animation: stackSlideIn 0.25s ease-out;
+}
+
+@keyframes floatToast {
+  0% { opacity: 0; transform: translateY(10px) scale(0.92); }
+  15% { opacity: 1; transform: translateY(0) scale(1); }
+  85% { opacity: 1; transform: translateY(-6px) scale(1); }
+  100% { opacity: 0; transform: translateY(-16px) scale(0.96); }
+}
+
+.animate-toast {
+  animation: floatToast 2.4s ease-out forwards;
+}
+
+/* Custom thin dungeon scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(20, 13, 9, 0.45);
+}
+::-webkit-scrollbar-thumb {
+  background: #6b4d37;
+  border-radius: 4px;
+  border: 1px solid #1a110d;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8a6448;
+}
