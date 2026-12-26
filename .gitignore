@@ -1,4 +1,5 @@
 node_modules
 dist
+public/cards
 .DS_Store
 *.local
