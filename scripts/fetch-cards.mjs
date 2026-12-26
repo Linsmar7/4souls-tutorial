@@ -22,6 +22,7 @@ async function getSheet(url) {
   return buf;
 }
 
+// 1. Deck backs
 for (const [key, url] of Object.entries(manifest.backs)) {
   const target = path.join(outBase, 'backs', `${key}.webp`);
   if (fs.existsSync(target)) continue;
@@ -29,6 +30,7 @@ for (const [key, url] of Object.entries(manifest.backs)) {
   await sharp(buf).resize({ width: 300 }).webp({ quality: 82 }).toFile(target);
 }
 
+// 2. PT-BR & EN cards
 for (const lang of ['pt', 'en']) {
   for (const [id, spec] of Object.entries(manifest[lang])) {
     const target = path.join(outBase, lang, `${id}.webp`);

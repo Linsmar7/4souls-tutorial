@@ -1,4 +1,4 @@
-// Verbatim official text of The Binding of Isaac: Four Souls — Extended Rulebook
+// Verbatim official text of The Binding of Isaac: Four Souls (Extended Rulebook)
 // Source: https://foursouls.com/rules/extended-rulebook
 
 export interface RulebookListItem {

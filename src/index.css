@@ -51,25 +51,85 @@
   background-size: 100% 100%, 60px 32px, 60px 32px, 120px 64px, 120px 64px;
 }
 
-/* Tabletop Dungeon Floor Surface */
+/* Tabletop Simulator Wood Table & Felt Surface */
 .tabletop-surface {
-  background-color: #34241a;
+  background-color: #1f1712;
   background-image:
-    radial-gradient(ellipse at 50% 45%, rgba(114, 84, 58, 0.38) 0%, rgba(34, 22, 15, 0.92) 82%),
+    radial-gradient(ellipse at 50% 48%, rgba(78, 56, 39, 0.34) 0%, rgba(16, 11, 8, 0.94) 84%),
     repeating-linear-gradient(
       90deg,
-      rgba(0, 0, 0, 0.08) 0px,
-      rgba(0, 0, 0, 0.08) 1px,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
       transparent 1px,
-      transparent 48px
+      transparent 52px
     ),
     repeating-linear-gradient(
       0deg,
-      rgba(0, 0, 0, 0.08) 0px,
-      rgba(0, 0, 0, 0.08) 1px,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
       transparent 1px,
-      transparent 48px
+      transparent 52px
     );
+}
+
+.tts-table-frame {
+  background: linear-gradient(180deg, #3a2a1e 0%, #241911 50%, #1a110b 100%);
+  border: 6px solid #160e09;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 224, 185, 0.14),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.65),
+    0 20px 45px rgba(0, 0, 0, 0.72);
+}
+
+.tts-shop-board {
+  background: linear-gradient(180deg, #5a3c23 0%, #442c19 100%);
+  border: 2.5px solid #26160b;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 214, 148, 0.22),
+    inset 0 0 18px rgba(0, 0, 0, 0.45),
+    0 4px 10px rgba(0, 0, 0, 0.55);
+}
+
+.tts-center-board {
+  background: linear-gradient(180deg, #dcd2c0 0%, #c8bca6 100%);
+  border: 2.5px solid #2b2016;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 252, 245, 0.6),
+    inset 0 -2px 6px rgba(68, 52, 36, 0.3),
+    0 4px 12px rgba(0, 0, 0, 0.55);
+}
+
+.tts-monster-board {
+  background: linear-gradient(180deg, #271a1c 0%, #170e10 100%);
+  border: 2.5px solid #3c171b;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 130, 145, 0.15),
+    inset 0 0 20px rgba(0, 0, 0, 0.65),
+    0 4px 10px rgba(0, 0, 0, 0.55);
+}
+
+.tts-mat-green {
+  background: linear-gradient(180deg, rgba(24, 54, 24, 0.72) 0%, rgba(15, 34, 15, 0.82) 100%);
+  border-color: #4ea847;
+  box-shadow: inset 0 0 24px rgba(78, 168, 71, 0.14);
+}
+
+.tts-mat-yellow {
+  background: linear-gradient(180deg, rgba(64, 56, 18, 0.72) 0%, rgba(39, 34, 11, 0.82) 100%);
+  border-color: #d6b83c;
+  box-shadow: inset 0 0 24px rgba(214, 184, 60, 0.14);
+}
+
+.tts-mat-blue {
+  background: linear-gradient(180deg, rgba(20, 46, 78, 0.76) 0%, rgba(12, 29, 51, 0.86) 100%);
+  border-color: #3f84d6;
+  box-shadow: inset 0 0 28px rgba(63, 132, 214, 0.18);
+}
+
+.tts-mat-red {
+  background: linear-gradient(180deg, rgba(72, 20, 22, 0.74) 0%, rgba(44, 12, 14, 0.84) 100%);
+  border-color: #c93b3f;
+  box-shadow: inset 0 0 24px rgba(201, 59, 63, 0.16);
 }
 
 /* Four Souls Display Typography */

@@ -8,89 +8,499 @@
     "character": "https://steamusercontent-a.akamaihd.net/ugc/2026096191572832986/5B5BFBB666B076E9AB09E739AAA2CE11209299C3/"
   },
   "pt": {
-    "isaac": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/", "idx": 4, "w": 4, "h": 3 },
-    "judas": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/", "idx": 5, "w": 4, "h": 3 },
-    "cain": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/", "idx": 1, "w": 4, "h": 3 },
-    "maggy": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/", "idx": 8, "w": 4, "h": 3 },
-    "the_d6": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/", "idx": 8, "w": 4, "h": 3 },
-    "book_of_belial": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/", "idx": 1, "w": 4, "h": 3 },
-    "sleight_of_hand": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/", "idx": 5, "w": 4, "h": 3 },
-    "yum_heart": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/", "idx": 9, "w": 4, "h": 3 },
-    "meat": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/", "idx": 49, "w": 10, "h": 7 },
-    "the_relic": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573251822/512AD66E68508E7342F66E1B521FADD4ACF3B2C6/", "idx": 31, "w": 7, "h": 6 },
-    "battery_pack": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577093168/FC8752CE6A0CEC29F7A26473B8635A5ABFEE5E75/", "idx": 5, "w": 8, "h": 7 },
-    "guppys_head": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/", "idx": 43, "w": 10, "h": 7 },
-    "bum_bo": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/", "idx": 11, "w": 10, "h": 7 },
-    "mr_boom": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/", "idx": 60, "w": 10, "h": 7 },
-    "spoon_bender": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573251822/512AD66E68508E7342F66E1B521FADD4ACF3B2C6/", "idx": 10, "w": 7, "h": 6 },
-    "cents_3": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573250582/CCAB8269618014C1F8182A5B12B82381FE3F8AF8/", "idx": 4, "w": 6, "h": 7 },
-    "cents_4": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 32, "w": 10, "h": 7 },
-    "cents_5": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577157977/7769E02D66847B848054EE9CD541BBD6B31A6991/", "idx": 0, "w": 5, "h": 5 },
-    "butter_bean": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 20, "w": 10, "h": 7 },
-    "bomb": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 16, "w": 10, "h": 7 },
-    "lil_battery": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911679994367/11F0161F783F333952A55E276FB9C808040E62A4/", "idx": 19, "w": 6, "h": 6 },
-    "dice_shard": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 28, "w": 10, "h": 7 },
-    "soul_heart": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573255260/C2A1CAFF0FDACF2CF6C455485882A22F135D372F/", "idx": 12, "w": 5, "h": 4 },
-    "the_lost_soul": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 51, "w": 10, "h": 7 },
-    "counterfeit_penny": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 23, "w": 10, "h": 7 },
-    "guppys_hairball": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/", "idx": 41, "w": 10, "h": 7 },
-    "fly": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/", "idx": 40, "w": 10, "h": 7 },
-    "gaper": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683949100/0B3AF8FD46F4D45BE24BDC724538B2C00F2586F4/", "idx": 7, "w": 5, "h": 5 },
-    "big_spider": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/", "idx": 1, "w": 10, "h": 7 },
-    "monstro": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577580021/32983CB073715D378CE468E9FF94312EDD602A56/", "idx": 3, "w": 6, "h": 7 },
-    "duke_of_flies": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577580021/32983CB073715D378CE468E9FF94312EDD602A56/", "idx": 28, "w": 6, "h": 7 },
-    "moms_heart": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/", "idx": 68, "w": 10, "h": 7 },
-    "delirium_indomitable": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686035582/F9069218AC7212E2F0A68B5D4E90F4DC42A25543/", "idx": 22, "w": 8, "h": 7 },
-    "troll_bombs": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577580021/32983CB073715D378CE468E9FF94312EDD602A56/", "idx": 32, "w": 6, "h": 7 },
-    "curse_of_greed": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/", "idx": 13, "w": 10, "h": 7 },
-    "ambush_fly": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/", "idx": 0, "w": 10, "h": 7 },
-    "isaacs_blessing": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911680010681/DC89ADA970CAFC49D34D76EB7F9CB3520E54DD25/", "idx": 38, "w": 10, "h": 7 },
-    "eternal_chest_room": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911680010681/DC89ADA970CAFC49D34D76EB7F9CB3520E54DD25/", "idx": 30, "w": 10, "h": 7 },
-    "soul_of_guppy": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039380/3566B13754FCE1012BFB79E0F47CA7C007EE401E/", "idx": 2, "w": 2, "h": 2 },
-    "soul_of_greed": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039380/3566B13754FCE1012BFB79E0F47CA7C007EE401E/", "idx": 1, "w": 2, "h": 2 },
-    "soul_of_gluttony": { "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039380/3566B13754FCE1012BFB79E0F47CA7C007EE401E/", "idx": 0, "w": 2, "h": 2 }
+    "isaac": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/",
+      "idx": 4,
+      "w": 4,
+      "h": 3
+    },
+    "judas": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/",
+      "idx": 5,
+      "w": 4,
+      "h": 3
+    },
+    "cain": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/",
+      "idx": 1,
+      "w": 4,
+      "h": 3
+    },
+    "maggy": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573043439/AA6C106477D099EEAD82DB7FA1885366294E0230/",
+      "idx": 8,
+      "w": 4,
+      "h": 3
+    },
+    "the_d6": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/",
+      "idx": 8,
+      "w": 4,
+      "h": 3
+    },
+    "book_of_belial": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/",
+      "idx": 1,
+      "w": 4,
+      "h": 3
+    },
+    "sleight_of_hand": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/",
+      "idx": 5,
+      "w": 4,
+      "h": 3
+    },
+    "yum_heart": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039561/473D40D8B86FE2361B89733EDDDB45FC6D959885/",
+      "idx": 9,
+      "w": 4,
+      "h": 3
+    },
+    "meat": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/",
+      "idx": 49,
+      "w": 10,
+      "h": 7
+    },
+    "the_relic": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573251822/512AD66E68508E7342F66E1B521FADD4ACF3B2C6/",
+      "idx": 31,
+      "w": 7,
+      "h": 6
+    },
+    "battery_pack": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577093168/FC8752CE6A0CEC29F7A26473B8635A5ABFEE5E75/",
+      "idx": 5,
+      "w": 8,
+      "h": 7
+    },
+    "guppys_head": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/",
+      "idx": 43,
+      "w": 10,
+      "h": 7
+    },
+    "bum_bo": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/",
+      "idx": 11,
+      "w": 10,
+      "h": 7
+    },
+    "mr_boom": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686003278/AE879C3C6F48CA1D52470B1702AC27939BC188FB/",
+      "idx": 60,
+      "w": 10,
+      "h": 7
+    },
+    "spoon_bender": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573251822/512AD66E68508E7342F66E1B521FADD4ACF3B2C6/",
+      "idx": 10,
+      "w": 7,
+      "h": 6
+    },
+    "cents_3": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573250582/CCAB8269618014C1F8182A5B12B82381FE3F8AF8/",
+      "idx": 4,
+      "w": 6,
+      "h": 7
+    },
+    "cents_4": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 32,
+      "w": 10,
+      "h": 7
+    },
+    "cents_5": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577157977/7769E02D66847B848054EE9CD541BBD6B31A6991/",
+      "idx": 0,
+      "w": 5,
+      "h": 5
+    },
+    "butter_bean": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 20,
+      "w": 10,
+      "h": 7
+    },
+    "bomb": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 16,
+      "w": 10,
+      "h": 7
+    },
+    "lil_battery": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911679994367/11F0161F783F333952A55E276FB9C808040E62A4/",
+      "idx": 19,
+      "w": 6,
+      "h": 6
+    },
+    "dice_shard": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 28,
+      "w": 10,
+      "h": 7
+    },
+    "soul_heart": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573255260/C2A1CAFF0FDACF2CF6C455485882A22F135D372F/",
+      "idx": 12,
+      "w": 5,
+      "h": 4
+    },
+    "the_lost_soul": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 51,
+      "w": 10,
+      "h": 7
+    },
+    "counterfeit_penny": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 23,
+      "w": 10,
+      "h": 7
+    },
+    "guppys_hairball": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911685997946/BEBAC4C1875DECD14F2A000D2A89C31ADF9577A1/",
+      "idx": 41,
+      "w": 10,
+      "h": 7
+    },
+    "fly": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/",
+      "idx": 40,
+      "w": 10,
+      "h": 7
+    },
+    "gaper": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683949100/0B3AF8FD46F4D45BE24BDC724538B2C00F2586F4/",
+      "idx": 7,
+      "w": 5,
+      "h": 5
+    },
+    "big_spider": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/",
+      "idx": 1,
+      "w": 10,
+      "h": 7
+    },
+    "monstro": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577580021/32983CB073715D378CE468E9FF94312EDD602A56/",
+      "idx": 3,
+      "w": 6,
+      "h": 7
+    },
+    "duke_of_flies": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577580021/32983CB073715D378CE468E9FF94312EDD602A56/",
+      "idx": 28,
+      "w": 6,
+      "h": 7
+    },
+    "moms_heart": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/",
+      "idx": 68,
+      "w": 10,
+      "h": 7
+    },
+    "delirium_indomitable": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911686035582/F9069218AC7212E2F0A68B5D4E90F4DC42A25543/",
+      "idx": 22,
+      "w": 8,
+      "h": 7
+    },
+    "troll_bombs": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191577580021/32983CB073715D378CE468E9FF94312EDD602A56/",
+      "idx": 32,
+      "w": 6,
+      "h": 7
+    },
+    "curse_of_greed": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/",
+      "idx": 13,
+      "w": 10,
+      "h": 7
+    },
+    "ambush_fly": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911683926753/9AB93DE7A7C13F40F1CFE5C22A0A458A6FEA6B68/",
+      "idx": 0,
+      "w": 10,
+      "h": 7
+    },
+    "isaacs_blessing": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911680010681/DC89ADA970CAFC49D34D76EB7F9CB3520E54DD25/",
+      "idx": 38,
+      "w": 10,
+      "h": 7
+    },
+    "eternal_chest_room": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096911680010681/DC89ADA970CAFC49D34D76EB7F9CB3520E54DD25/",
+      "idx": 30,
+      "w": 10,
+      "h": 7
+    },
+    "soul_of_guppy": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039380/3566B13754FCE1012BFB79E0F47CA7C007EE401E/",
+      "idx": 2,
+      "w": 2,
+      "h": 2
+    },
+    "soul_of_greed": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039380/3566B13754FCE1012BFB79E0F47CA7C007EE401E/",
+      "idx": 1,
+      "w": 2,
+      "h": 2
+    },
+    "soul_of_gluttony": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/2026096191573039380/3566B13754FCE1012BFB79E0F47CA7C007EE401E/",
+      "idx": 0,
+      "w": 2,
+      "h": 2
+    }
   },
   "en": {
-    "isaac": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/", "idx": 4, "w": 4, "h": 3 },
-    "judas": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/", "idx": 5, "w": 4, "h": 3 },
-    "cain": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/", "idx": 1, "w": 4, "h": 3 },
-    "maggy": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/", "idx": 8, "w": 4, "h": 3 },
-    "the_d6": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/", "idx": 8, "w": 4, "h": 3 },
-    "book_of_belial": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/", "idx": 1, "w": 4, "h": 3 },
-    "sleight_of_hand": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/", "idx": 5, "w": 4, "h": 3 },
-    "yum_heart": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/", "idx": 9, "w": 4, "h": 3 },
-    "meat": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840960756/D4B93DE19799B50420F1A34E179E2BAFACA1276A/", "idx": 14, "w": 7, "h": 5 },
-    "the_relic": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840963061/DF6AB94BA6CBFD107FAC7D013ABBC0D9047B84D5/", "idx": 30, "w": 7, "h": 5 },
-    "battery_pack": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841025983/637DE3E4EE5DD8D57C13ABFDE8E423FA558318C6/", "idx": 5, "w": 7, "h": 5 },
-    "guppys_head": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840960756/D4B93DE19799B50420F1A34E179E2BAFACA1276A/", "idx": 8, "w": 7, "h": 5 },
-    "bum_bo": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840955134/0D7D21588ED9E9ECA890AB29981B13FB834401E9/", "idx": 11, "w": 7, "h": 5 },
-    "mr_boom": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840960756/D4B93DE19799B50420F1A34E179E2BAFACA1276A/", "idx": 25, "w": 7, "h": 5 },
-    "spoon_bender": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840963061/DF6AB94BA6CBFD107FAC7D013ABBC0D9047B84D5/", "idx": 9, "w": 7, "h": 5 },
-    "cents_3": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/", "idx": 6, "w": 7, "h": 5 },
-    "cents_4": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/", "idx": 12, "w": 7, "h": 5 },
-    "cents_5": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/", "idx": 15, "w": 7, "h": 5 },
-    "butter_bean": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/", "idx": 27, "w": 7, "h": 5 },
-    "bomb": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/", "idx": 23, "w": 7, "h": 5 },
-    "lil_battery": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841005999/8CAD9553A7EC6FB1AB819A6E27E93B9DF6831D02/", "idx": 5, "w": 5, "h": 4 },
-    "dice_shard": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/", "idx": 34, "w": 7, "h": 5 },
-    "soul_heart": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841005999/8CAD9553A7EC6FB1AB819A6E27E93B9DF6831D02/", "idx": 13, "w": 5, "h": 4 },
-    "the_lost_soul": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1753581023987758781/EF808A8B8EFC5A463F5FE3FE51F44E8B4B09A1CD/", "idx": 0, "w": 1, "h": 1 },
-    "counterfeit_penny": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840925939/8AE966EB0E34EC64B7A387514F8ED8C459FC0983/", "idx": 25, "w": 7, "h": 5 },
-    "guppys_hairball": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840925939/8AE966EB0E34EC64B7A387514F8ED8C459FC0983/", "idx": 34, "w": 7, "h": 5 },
-    "fly": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840934634/8AC88ADB913370A932FAA19C2E8605364F33BB90/", "idx": 5, "w": 7, "h": 5 },
-    "gaper": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840972518/8851594EBCF42FBA2B8C82E712C24C1C9CD82644/", "idx": 7, "w": 5, "h": 4 },
-    "big_spider": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840932994/59F9A6A4B70FE64D763ED2CDBD7224C287129FE9/", "idx": 1, "w": 7, "h": 5 },
-    "monstro": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840941762/D4D218DD68A492DDF712A34F0ED2FC7EC6B39F93/", "idx": 2, "w": 7, "h": 5 },
-    "duke_of_flies": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840941762/D4D218DD68A492DDF712A34F0ED2FC7EC6B39F93/", "idx": 27, "w": 7, "h": 5 },
-    "moms_heart": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840934634/8AC88ADB913370A932FAA19C2E8605364F33BB90/", "idx": 33, "w": 7, "h": 5 },
-    "delirium_indomitable": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841008805/2D7022581BE8936AF66A065B95F025E1B21E3FD6/", "idx": 22, "w": 7, "h": 5 },
-    "troll_bombs": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840985967/FB17F3F16A3D067D87E26AAAFB44E2A3DB4A14CC/", "idx": 27, "w": 6, "h": 5 },
-    "curse_of_greed": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840932994/59F9A6A4B70FE64D763ED2CDBD7224C287129FE9/", "idx": 13, "w": 7, "h": 5 },
-    "ambush_fly": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840932994/59F9A6A4B70FE64D763ED2CDBD7224C287129FE9/", "idx": 0, "w": 7, "h": 5 },
-    "isaacs_blessing": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841013972/5F377A8E66DA69AB48B8AE6BF13B605CDE2C1A44/", "idx": 38, "w": 7, "h": 7 },
-    "eternal_chest_room": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841013972/5F377A8E66DA69AB48B8AE6BF13B605CDE2C1A44/", "idx": 30, "w": 7, "h": 7 },
-    "soul_of_guppy": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840894214/B9BB3B9EAD1627AF1A5D63B17E05C2EC09E724A2/", "idx": 2, "w": 2, "h": 2 },
-    "soul_of_greed": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840894214/B9BB3B9EAD1627AF1A5D63B17E05C2EC09E724A2/", "idx": 1, "w": 2, "h": 2 },
-    "soul_of_gluttony": { "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840894214/B9BB3B9EAD1627AF1A5D63B17E05C2EC09E724A2/", "idx": 0, "w": 2, "h": 2 }
+    "isaac": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/",
+      "idx": 4,
+      "w": 4,
+      "h": 3
+    },
+    "judas": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/",
+      "idx": 5,
+      "w": 4,
+      "h": 3
+    },
+    "cain": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/",
+      "idx": 1,
+      "w": 4,
+      "h": 3
+    },
+    "maggy": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840909025/D29CF9AC50926A1447E015C981B3D53CF9873155/",
+      "idx": 8,
+      "w": 4,
+      "h": 3
+    },
+    "the_d6": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/",
+      "idx": 8,
+      "w": 4,
+      "h": 3
+    },
+    "book_of_belial": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/",
+      "idx": 1,
+      "w": 4,
+      "h": 3
+    },
+    "sleight_of_hand": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/",
+      "idx": 5,
+      "w": 4,
+      "h": 3
+    },
+    "yum_heart": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840948164/F8692286A0EB9BF29F3F5D43041659840BAB6E9B/",
+      "idx": 9,
+      "w": 4,
+      "h": 3
+    },
+    "meat": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840960756/D4B93DE19799B50420F1A34E179E2BAFACA1276A/",
+      "idx": 14,
+      "w": 7,
+      "h": 5
+    },
+    "the_relic": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840963061/DF6AB94BA6CBFD107FAC7D013ABBC0D9047B84D5/",
+      "idx": 30,
+      "w": 7,
+      "h": 5
+    },
+    "battery_pack": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841025983/637DE3E4EE5DD8D57C13ABFDE8E423FA558318C6/",
+      "idx": 5,
+      "w": 7,
+      "h": 5
+    },
+    "guppys_head": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840960756/D4B93DE19799B50420F1A34E179E2BAFACA1276A/",
+      "idx": 8,
+      "w": 7,
+      "h": 5
+    },
+    "bum_bo": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840955134/0D7D21588ED9E9ECA890AB29981B13FB834401E9/",
+      "idx": 11,
+      "w": 7,
+      "h": 5
+    },
+    "mr_boom": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840960756/D4B93DE19799B50420F1A34E179E2BAFACA1276A/",
+      "idx": 25,
+      "w": 7,
+      "h": 5
+    },
+    "spoon_bender": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840963061/DF6AB94BA6CBFD107FAC7D013ABBC0D9047B84D5/",
+      "idx": 9,
+      "w": 7,
+      "h": 5
+    },
+    "cents_3": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/",
+      "idx": 6,
+      "w": 7,
+      "h": 5
+    },
+    "cents_4": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/",
+      "idx": 12,
+      "w": 7,
+      "h": 5
+    },
+    "cents_5": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/",
+      "idx": 15,
+      "w": 7,
+      "h": 5
+    },
+    "butter_bean": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/",
+      "idx": 27,
+      "w": 7,
+      "h": 5
+    },
+    "bomb": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/",
+      "idx": 23,
+      "w": 7,
+      "h": 5
+    },
+    "lil_battery": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841005999/8CAD9553A7EC6FB1AB819A6E27E93B9DF6831D02/",
+      "idx": 5,
+      "w": 5,
+      "h": 4
+    },
+    "dice_shard": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841003698/4860B8D45F95F3845ABF278FA5027C28862A46D9/",
+      "idx": 34,
+      "w": 7,
+      "h": 5
+    },
+    "soul_heart": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841005999/8CAD9553A7EC6FB1AB819A6E27E93B9DF6831D02/",
+      "idx": 13,
+      "w": 5,
+      "h": 4
+    },
+    "the_lost_soul": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1753581023987758781/EF808A8B8EFC5A463F5FE3FE51F44E8B4B09A1CD/",
+      "idx": 0,
+      "w": 1,
+      "h": 1
+    },
+    "counterfeit_penny": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840925939/8AE966EB0E34EC64B7A387514F8ED8C459FC0983/",
+      "idx": 25,
+      "w": 7,
+      "h": 5
+    },
+    "guppys_hairball": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840925939/8AE966EB0E34EC64B7A387514F8ED8C459FC0983/",
+      "idx": 34,
+      "w": 7,
+      "h": 5
+    },
+    "fly": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840934634/8AC88ADB913370A932FAA19C2E8605364F33BB90/",
+      "idx": 5,
+      "w": 7,
+      "h": 5
+    },
+    "gaper": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840972518/8851594EBCF42FBA2B8C82E712C24C1C9CD82644/",
+      "idx": 7,
+      "w": 5,
+      "h": 4
+    },
+    "big_spider": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840932994/59F9A6A4B70FE64D763ED2CDBD7224C287129FE9/",
+      "idx": 1,
+      "w": 7,
+      "h": 5
+    },
+    "monstro": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840941762/D4D218DD68A492DDF712A34F0ED2FC7EC6B39F93/",
+      "idx": 2,
+      "w": 7,
+      "h": 5
+    },
+    "duke_of_flies": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840941762/D4D218DD68A492DDF712A34F0ED2FC7EC6B39F93/",
+      "idx": 27,
+      "w": 7,
+      "h": 5
+    },
+    "moms_heart": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840934634/8AC88ADB913370A932FAA19C2E8605364F33BB90/",
+      "idx": 33,
+      "w": 7,
+      "h": 5
+    },
+    "delirium_indomitable": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841008805/2D7022581BE8936AF66A065B95F025E1B21E3FD6/",
+      "idx": 22,
+      "w": 7,
+      "h": 5
+    },
+    "troll_bombs": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840985967/FB17F3F16A3D067D87E26AAAFB44E2A3DB4A14CC/",
+      "idx": 27,
+      "w": 6,
+      "h": 5
+    },
+    "curse_of_greed": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840932994/59F9A6A4B70FE64D763ED2CDBD7224C287129FE9/",
+      "idx": 13,
+      "w": 7,
+      "h": 5
+    },
+    "ambush_fly": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840932994/59F9A6A4B70FE64D763ED2CDBD7224C287129FE9/",
+      "idx": 0,
+      "w": 7,
+      "h": 5
+    },
+    "isaacs_blessing": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841013972/5F377A8E66DA69AB48B8AE6BF13B605CDE2C1A44/",
+      "idx": 38,
+      "w": 7,
+      "h": 7
+    },
+    "eternal_chest_room": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544841013972/5F377A8E66DA69AB48B8AE6BF13B605CDE2C1A44/",
+      "idx": 30,
+      "w": 7,
+      "h": 7
+    },
+    "soul_of_guppy": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840894214/B9BB3B9EAD1627AF1A5D63B17E05C2EC09E724A2/",
+      "idx": 2,
+      "w": 2,
+      "h": 2
+    },
+    "soul_of_greed": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840894214/B9BB3B9EAD1627AF1A5D63B17E05C2EC09E724A2/",
+      "idx": 1,
+      "w": 2,
+      "h": 2
+    },
+    "soul_of_gluttony": {
+      "url": "https://steamusercontent-a.akamaihd.net/ugc/1866176544840894214/B9BB3B9EAD1627AF1A5D63B17E05C2EC09E724A2/",
+      "idx": 0,
+      "w": 2,
+      "h": 2
+    }
   }
 }

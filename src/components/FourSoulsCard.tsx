@@ -65,6 +65,7 @@ export const FourSoulsCard: React.FC<FourSoulsCardProps> = ({
         tapped ? 'rotate-[13deg]' : ''
       } ${dimmed ? 'opacity-50 grayscale-[0.4]' : ''}`}
     >
+      {/* Covered cards stacked underneath */}
       {coveredCount > 0 && (
         <div
           className="absolute inset-0 rounded-lg border-2 border-[#140c08] bg-[#2a1d17] shadow pointer-events-none"
@@ -103,6 +104,7 @@ export const FourSoulsCard: React.FC<FourSoulsCardProps> = ({
           loading="eager"
         />
 
+        {/* Tapped overlay indicator */}
         {tapped && !faceDown && (
           <div className="absolute inset-0 bg-black/30 flex items-center justify-center pointer-events-none">
             <span className="px-1.5 py-0.5 rounded bg-[#140c08]/90 border border-[#ffd24c] text-[#ffd24c] font-isaac font-bold text-[9px] tracking-wider -rotate-12 shadow">
@@ -111,6 +113,7 @@ export const FourSoulsCard: React.FC<FourSoulsCardProps> = ({
           </div>
         )}
 
+        {/* Damage token on damaged monsters */}
         {damage > 0 && typeof currentHp === 'number' && !faceDown && (
           <div
             title={`HP: ${currentHp}/${card.stats?.hp}`}
@@ -120,12 +123,14 @@ export const FourSoulsCard: React.FC<FourSoulsCardProps> = ({
           </div>
         )}
 
+        {/* Counters token */}
         {counters > 0 && !faceDown && (
           <div className="absolute top-1.5 right-1.5 px-1.5 py-0.5 rounded-full bg-[#ffd24c] border-2 border-[#140c08] text-[#140c08] font-isaac font-bold text-[10px] shadow-md">
             ★ {counters}
           </div>
         )}
 
+        {/* Zoom button on hover (like holding Alt in TTS) */}
         {onInspect && !faceDown && size !== 'lg' && (
           <button
             type="button"
@@ -140,6 +145,7 @@ export const FourSoulsCard: React.FC<FourSoulsCardProps> = ({
           </button>
         )}
 
+        {/* Covered stack badge */}
         {coveredCount > 0 && (
           <div className="absolute top-1 right-1 px-1.5 py-0.5 rounded-full bg-[#3b1c1c]/95 border border-[#ffadad] text-[#ffdad4] font-isaac font-bold text-[9px] shadow">
             +{coveredCount} {lang === 'pt-BR' ? 'coberto' : 'covered'}
@@ -147,6 +153,7 @@ export const FourSoulsCard: React.FC<FourSoulsCardProps> = ({
         )}
       </div>
 
+      {/* Floating action badge */}
       {actionBadge && !disabled && (
         <div className="pointer-events-none absolute -bottom-2.5 left-1/2 -translate-x-1/2 z-30 whitespace-nowrap px-2 py-0.5 rounded-full bg-[#ffd24c] border-2 border-[#140c08] text-[#140c08] font-isaac font-bold text-[10px] shadow-md">
           {actionBadge}
@@ -176,6 +183,7 @@ export const RealDeckPile: React.FC<{
         onClick ? 'cursor-pointer hover:-translate-y-1' : 'cursor-default'
       } ${highlighted ? 'tutorial-target rounded-[10px]' : ''}`}
     >
+      {/* Physical deck thickness illusion */}
       <div className="absolute inset-0 translate-x-[4px] translate-y-[4px] rounded-[9px] bg-[#1a110d] border border-black/80" />
       <div className="absolute inset-0 translate-x-[2px] translate-y-[2px] rounded-[9px] bg-[#2a1c14] border border-black/80" />
 

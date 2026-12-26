@@ -170,8 +170,8 @@ export const RulebookCodexModal: React.FC<RulebookCodexModalProps> = ({ open, la
             <div className="min-w-0">
               <h2 className="isaac-section-tag text-base sm:text-xl leading-tight truncate">
                 {lang === 'pt-BR'
-                  ? 'Extended Rulebook — Tradução Integral Oficial'
-                  : 'Extended Rulebook — Official Original Text'}
+                  ? 'Extended Rulebook: Tradução Integral Oficial'
+                  : 'Extended Rulebook: Official Original Text'}
               </h2>
               <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-[#3b2517] font-semibold">
                 <span>

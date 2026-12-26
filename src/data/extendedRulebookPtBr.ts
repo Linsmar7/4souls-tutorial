@@ -1,4 +1,4 @@
-// Tradução integral oficial em PT-BR de The Binding of Isaac: Four Souls — Extended Rulebook
+// Tradução integral oficial em PT-BR de The Binding of Isaac: Four Souls (Extended Rulebook)
 // Fonte original: https://foursouls.com/rules/extended-rulebook
 
 import type { RulebookChapter } from './extendedRulebook';

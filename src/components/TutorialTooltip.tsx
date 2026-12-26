@@ -18,6 +18,10 @@ interface Pos {
   centered: boolean;
 }
 
+/**
+ * Anchored floating tooltip that pauses the tabletop match and points cleanly
+ * next to the highlighted element (with automatic viewport clamping).
+ */
 export const TutorialTooltip: React.FC<TutorialTooltipProps> = ({
   step,
   stepIndex,
@@ -37,6 +41,7 @@ export const TutorialTooltip: React.FC<TutorialTooltipProps> = ({
     const h = box ? box.offsetHeight : 170;
 
     if (step.preferredSide === 'center' || !step.anchorId || vw < 768) {
+      // On mobile or explicit center pause, dock cleanly at bottom-center or top-center
       setPos({
         top: Math.max(70, Math.min(vh - h - 14, step.preferredSide === 'center' ? (vh - h) / 2 : 70)),
         left: Math.max(12, (vw - w) / 2),

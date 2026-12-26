@@ -29,6 +29,7 @@ export const App: React.FC = () => {
 
   return (
     <div className="min-h-screen basement-bg text-[#f7ebd9] flex flex-col">
+      {/* Clean Header */}
       <header className="sticky top-0 z-40 bg-[#1a110d]/95 border-b-[3px] border-[#0e0805] shadow-lg backdrop-blur-xs">
         <div className="max-w-[1520px] mx-auto px-3 sm:px-5 py-2 flex flex-wrap items-center justify-between gap-2">
           <button

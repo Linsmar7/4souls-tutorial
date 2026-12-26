@@ -39,8 +39,8 @@ export const CARDS: Record<string, CardDef> = {
     name: { en: 'Judas', 'pt-BR': 'Judas' },
     stats: { hp: 2, attack: 1 },
     summary: {
-      en: 'Starts with Book of Belial — loves messing with other players’ dice rolls.',
-      'pt-BR': 'Começa com Bíblia Satânica (Book of Belial) — adora atrapalhar o dado dos outros.',
+      en: 'Starts with Book of Belial. Loves messing with other players’ dice rolls.',
+      'pt-BR': 'Começa com Bíblia Satânica (Book of Belial). Adora atrapalhar o dado dos outros.',
     },
   },
   maggy: {

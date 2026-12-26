@@ -81,14 +81,19 @@ export const CardArt: React.FC<{ artKey: string; className?: string }> = ({ artK
         <svg viewBox="0 0 120 84" className={className}>
           <rect width="120" height="84" fill="#d9c6b2" />
           <ellipse cx="60" cy="76" rx="28" ry="6" fill="rgba(26,17,13,0.22)" />
+          {/* Body */}
           <path d="M47 56 C47 72, 73 72, 73 56 Z" fill="#f4cfc2" stroke="#1a110d" strokeWidth="3" />
+          {/* Head */}
           <ellipse cx="60" cy="36" rx="25" ry="21" fill="#f7d5c8" stroke="#1a110d" strokeWidth="3.2" />
+          {/* Tear streams */}
           <path d="M44 42 C41 51, 41 62, 46 66 C50 66, 51 54, 49 42 Z" fill="#7ec9ee" opacity="0.88" />
           <path d="M76 42 C79 51, 79 62, 74 66 C70 66, 69 54, 71 42 Z" fill="#7ec9ee" opacity="0.88" />
+          {/* Eyes */}
           <circle cx="48" cy="37" r="6" fill="#1a110d" />
           <circle cx="72" cy="37" r="6" fill="#1a110d" />
           <circle cx="46" cy="35" r="2.2" fill="#fff" />
           <circle cx="70" cy="35" r="2.2" fill="#fff" />
+          {/* Sad mouth */}
           <path d="M54 47 Q60 42 66 47" stroke="#1a110d" strokeWidth="2.8" fill="none" strokeLinecap="round" />
         </svg>
       );
@@ -99,8 +104,10 @@ export const CardArt: React.FC<{ artKey: string; className?: string }> = ({ artK
           <ellipse cx="60" cy="77" rx="26" ry="5" fill="rgba(26,17,13,0.24)" />
           <path d="M48 58 C48 73, 72 73, 72 58 Z" fill="#f4cfc2" stroke="#1a110d" strokeWidth="3" />
           <ellipse cx="60" cy="42" rx="22" ry="18" fill="#f5d1c4" stroke="#1a110d" strokeWidth="3" />
+          {/* Fez Hat */}
           <path d="M46 26 L51 9 L69 9 L74 26 Z" fill="#b3242b" stroke="#1a110d" strokeWidth="3" strokeLinejoin="round" />
           <path d="M69 11 C78 14, 80 22, 77 28" stroke="#e5b349" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          {/* Smug/Stern Eyes */}
           <circle cx="50" cy="42" r="5" fill="#1a110d" />
           <circle cx="70" cy="42" r="5" fill="#1a110d" />
           <path d="M44 35 L56 38 M76 35 L64 38" stroke="#1a110d" strokeWidth="2.6" strokeLinecap="round" />
@@ -174,10 +181,14 @@ export const CardArt: React.FC<{ artKey: string; className?: string }> = ({ artK
       return (
         <svg viewBox="0 0 120 84" className={className}>
           <rect width="120" height="84" fill={artKey === 'soul_of_guppy' ? '#bfefff' : '#d5c7c2'} />
+          {/* Cat ears */}
           <path d="M36 32 L38 14 L52 24 Z" fill="#2b2628" stroke="#1a110d" strokeWidth="3" strokeLinejoin="round" />
           <path d="M84 32 L82 14 L68 24 Z" fill="#2b2628" stroke="#1a110d" strokeWidth="3" strokeLinejoin="round" />
+          {/* Cat head */}
           <ellipse cx="60" cy="46" rx="26" ry="22" fill={artKey === 'guppys_hairball' ? '#4a4347' : '#2b2628'} stroke="#1a110d" strokeWidth="3.2" />
+          {/* White chin */}
           <ellipse cx="60" cy="54" rx="14" ry="10" fill="#f0ece8" />
+          {/* X eyes or ghost eyes */}
           {artKey === 'soul_of_guppy' ? (
             <>
               <circle cx="50" cy="42" r="4.5" fill="#8ce7ff" />
@@ -351,6 +362,7 @@ export const CardArt: React.FC<{ artKey: string; className?: string }> = ({ artK
           <path d="M26 62 C24 28, 42 14, 62 14 C82 14, 96 30, 94 62 C82 72, 38 72, 26 62 Z" fill="#e3a69c" stroke="#1a110d" strokeWidth="3.5" />
           <circle cx="46" cy="34" r="5" fill="#1a110d" />
           <circle cx="72" cy="33" r="6" fill="#1a110d" />
+          {/* Cleft grin */}
           <path d="M36 52 Q52 44 60 54 Q70 43 84 52 Q64 68 36 52 Z" fill="#5e1217" stroke="#1a110d" strokeWidth="2.8" />
           <rect x="46" y="50" width="6" height="6" fill="#fff5e6" stroke="#1a110d" strokeWidth="1.5" />
           <rect x="65" y="49" width="7" height="7" fill="#fff5e6" stroke="#1a110d" strokeWidth="1.5" />
@@ -472,6 +484,7 @@ export const DeckBackCard: React.FC<{
           {label}
         </span>
 
+        {/* Iconic Deck Emblem */}
         <div className="my-auto">
           {kind === 'treasure' && (
             <svg viewBox="0 0 48 48" className="w-10 h-10">

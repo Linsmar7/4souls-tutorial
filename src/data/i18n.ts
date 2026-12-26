@@ -14,8 +14,8 @@ export const UI = {
     'pt-BR': 'Aprenda Four Souls jogando uma partida real',
   },
   heroDesc: {
-    en: 'Sit at a 4-player table with Cain, Judas, and Maggy. Play one real, continuous match turn by turn — every card, coin, item, and heal follows the official rules from Turn 1 until you claim 4 Souls.',
-    'pt-BR': 'Sente em uma mesa de 4 jogadores com Cain, Judas e Maggy. Jogue uma partida real e contínua turno por turno — cada carta, moeda, item e cura segue as regras oficiais do Turno 1 até você juntar 4 Almas.',
+    en: 'Sit at a 4-player table with Cain, Judas, and Maggy. Play one real, continuous match turn by turn: every card, coin, item, and heal follows the official rules from Turn 1 until you claim 4 Souls.',
+    'pt-BR': 'Sente em uma mesa de 4 jogadores com Cain, Judas e Maggy. Jogue uma partida real e contínua turno por turno: cada carta, moeda, item e cura segue as regras oficiais do Turno 1 até você juntar 4 Almas.',
   },
   startMatch: { en: 'Play Tutorial', 'pt-BR': 'Jogar Tutorial' },
   resumeMatch: { en: 'Resume Match', 'pt-BR': 'Continuar Partida' },
@@ -50,8 +50,8 @@ export const UI = {
   priorityOther: { en: 'Waiting…', 'pt-BR': 'Aguardando…' },
   barterTitle: { en: 'Barter Deal (Off the Stack)', 'pt-BR': 'Barganha (Fora da Pilha)' },
   barterWarning: {
-    en: 'You can only trade ¢ and promises (never items, loot cards, or souls). Promises are not binding — and coins GIVEN in a Barter do not trigger Counterfeit Penny!',
-    'pt-BR': 'Só vale trocar ¢ e promessas (nunca itens, cartas ou almas). Promessas não são obrigatórias — e moedas DADAS na Barganha não ativam a Moeda falsificada!',
+    en: 'You can only trade ¢ and promises (never items, loot cards, or souls). Promises are not binding, and coins GIVEN in a Barter do not trigger Counterfeit Penny!',
+    'pt-BR': 'Só vale trocar ¢ e promessas (nunca itens, cartas ou almas). Promessas não são obrigatórias, e moedas DADAS na Barganha não ativam a Moeda falsificada!',
   },
   acceptDeal: { en: 'Accept Deal', 'pt-BR': 'Aceitar Acordo' },
   declineDeal: { en: 'Decline', 'pt-BR': 'Recusar' },
@@ -60,12 +60,12 @@ export const UI = {
     'pt-BR': 'Clique na carta ou botão destacado para este passo.',
   },
   victoryTitle: {
-    en: '4 Souls — You won the match!',
-    'pt-BR': '4 Almas — Você venceu a partida!',
+    en: '4 Souls! You won the match!',
+    'pt-BR': '4 Almas! Você venceu a partida!',
   },
   victoryDesc: {
-    en: 'You played a full 5-round 4-player match from setup to victory — learning turns, shopping, combat, end-of-turn full healing, the stack, fizzling, events, death penalties, covered monsters, rooms, trinkets, curses, bartering, paid ($) items, and bonus souls!',
-    'pt-BR': 'Você jogou uma partida completa de 5 rodadas do início até a vitória — aprendendo na prática turnos, loja, combate, cura total no fim de todo turno, pilha, fizzle, eventos, morte, monstros cobertos, salas, trinkets, maldições, barganha, itens pagos ($) e almas bônus!',
+    en: 'You played a full 5-round 4-player match from setup to victory, learning turns, shopping, combat, end-of-turn full healing, the stack, fizzling, events, death penalties, covered monsters, rooms, trinkets, curses, bartering, paid ($) items, and bonus souls!',
+    'pt-BR': 'Você jogou uma partida completa de 5 rodadas do início até a vitória, aprendendo na prática turnos, loja, combate, cura total no fim de todo turno, pilha, fizzle, eventos, morte, monstros cobertos, salas, trinkets, maldições, barganha, itens pagos ($) e almas bônus!',
   },
   playAgain: { en: 'Play Again', 'pt-BR': 'Jogar de Novo' },
 };

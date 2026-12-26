@@ -212,7 +212,7 @@ export const MATCH_STEPS: MatchStep[] = [
     ctaLabel: { en: 'Start My Turn 1', 'pt-BR': 'Começar meu Turno 1' },
   },
 
-  // ================= STAGE 2: YOUR TURN 1 — PHASES, SHOP & COMBAT =================
+  // ================= STAGE 2: YOUR TURN 1 (PHASES, SHOP & COMBAT) =================
   {
     id: 'm_t1_recharge',
     stage: 'turn_shop',
@@ -271,8 +271,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'turn_shop',
     title: { en: 'Pass 10¢!', 'pt-BR': 'Passe de 10¢!' },
     body: {
-      en: 'Awesome — now you have an extra Loot play! Click "4 Cents!" to reach 12¢.',
-      'pt-BR': 'Boa — agora você pode jogar mais 1 Loot! Clique em "4 centavos!" para chegar a 12¢.',
+      en: 'Awesome! Now you have an extra Loot play! Click "4 Cents!" to reach 12¢.',
+      'pt-BR': 'Boa! Agora você pode jogar mais 1 Loot! Clique em "4 centavos!" para chegar a 12¢.',
     },
     expectedAction: 'PLAY_LOOT',
     expectedCardId: 'cents_4',
@@ -284,8 +284,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'turn_shop',
     title: { en: 'Buy Meat! from the Shop (10¢)', 'pt-BR': 'Compre Carne! na Loja (10¢)' },
     body: {
-      en: 'You may make 1 Shop purchase per turn when nothing is waiting on the Stack. Click "Meat!" — it gives you +1 on every attack dice roll!',
-      'pt-BR': 'Você pode fazer 1 compra por turno (com a pilha vazia). Clique em "Carne!" — ela soma +1 em todos os seus dados de ataque!',
+      en: 'You may make 1 Shop purchase per turn when nothing is waiting on the Stack. Click "Meat!", which gives you +1 on every attack dice roll!',
+      'pt-BR': 'Você pode fazer 1 compra por turno (com a pilha vazia). Clique em "Carne!", que soma +1 em todos os seus dados de ataque!',
     },
     tip: {
       en: 'You can also buy the face-down top card of the Treasure Deck for 10¢.',
@@ -328,7 +328,7 @@ export const MATCH_STEPS: MatchStep[] = [
   {
     id: 'm_t1_d6',
     stage: 'turn_shop',
-    title: { en: 'Rolls wait on the Stack — use The D6!', 'pt-BR': 'O dado espera na Pilha — use O D6!' },
+    title: { en: 'Rolls wait on the Stack: use The D6!', 'pt-BR': 'O dado espera na Pilha: use O D6!' },
     body: {
       en: 'You rolled 2 (+1 Meat! = 3, still a miss!). Before a roll takes effect, it waits on The Stack so players can react. Click "The D6" to reroll it!',
       'pt-BR': 'Você tirou 2 (+1 Carne! = 3, ainda erra!). Todo dado espera na Pilha antes de acontecer pra dar chance de reagir. Clique em "O D6" para rolar de novo!',
@@ -383,7 +383,7 @@ export const MATCH_STEPS: MatchStep[] = [
     preferredSide: 'top',
   },
 
-  // ================= STAGE 3: TURN 2 — BOSS FIGHT, STACK WAR & SOUL #1 =================
+  // ================= STAGE 3: TURN 2 (BOSS FIGHT, STACK WAR & SOUL #1) =================
   {
     id: 'm_t2_bots_recap',
     stage: 'combat_stack',
@@ -393,8 +393,8 @@ export const MATCH_STEPS: MatchStep[] = [
       'pt-BR': 'No turno do Cain, ele acertou o Monstro 2 vezes, errou 2 e morreu! Como o turno do Cain acabou, TANTO o Cain quanto o Monstro curaram TODA a vida de volta (4/4 HP)!',
     },
     tip: {
-      en: 'Damage NEVER carries over between turns — if you want Monstro’s Soul, you must beat all 4 HP on YOUR turn!',
-      'pt-BR': 'Dano NUNCA sobra de um turno pro outro — pra pegar a Alma do Monstro, você precisa tirar os 4 de vida no SEU turno!',
+      en: 'Damage NEVER carries over between turns. If you want Monstro’s Soul, you must beat all 4 HP on YOUR turn!',
+      'pt-BR': 'Dano NUNCA sobra de um turno pro outro. Pra pegar a Alma do Monstro, você precisa tirar os 4 de vida no SEU turno!',
     },
     expectedAction: 'CONTINUE',
     anchorId: 'monster-slot-1',
@@ -443,8 +443,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'combat_stack',
     title: { en: 'Throw Bomb! during combat', 'pt-BR': 'Jogue Bomba! no meio da luta' },
     body: {
-      en: 'Direct hit (5 + 1 = 6)! Monstro is at 3/4 HP. You can play Loot cards even mid-fight — click "Bomb!" (your free Loot) to knock Monstro down to 2/4 HP without rolling!',
-      'pt-BR': 'Acertou (5 + 1 = 6)! Monstro caiu pra 3/4 HP. Você pode jogar Loot no meio do combate — clique em "Bomba!" (seu Loot grátis) pra tirar +1 de vida sem precisar rolar!',
+      en: 'Direct hit (5 + 1 = 6)! Monstro is at 3/4 HP. You can play Loot cards even mid-fight: click "Bomb!" (your free Loot) to knock Monstro down to 2/4 HP without rolling!',
+      'pt-BR': 'Acertou (5 + 1 = 6)! Monstro caiu pra 3/4 HP. Você pode jogar Loot no meio do combate: clique em "Bomba!" (seu Loot grátis) pra tirar +1 de vida sem precisar rolar!',
     },
     expectedAction: 'PLAY_LOOT',
     expectedCardId: 'bomb',
@@ -468,8 +468,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'combat_stack',
     title: { en: 'Final hit for Soul #1!', 'pt-BR': 'Golpe final pela Alma #1!' },
     body: {
-      en: 'Another hit (4 + 1 = 5)! Monstro has just 1 HP left. Click "Roll Attack D6" — and watch what Judas does!',
-      'pt-BR': 'Outro acerto (4 + 1 = 5)! Falta só 1 de vida pro Monstro cair. Clique em "Rolar Dado" — e olha o que o Judas vai aprontar!',
+      en: 'Another hit (4 + 1 = 5)! Monstro has just 1 HP left. Click "Roll Attack D6" and watch what Judas does!',
+      'pt-BR': 'Outro acerto (4 + 1 = 5)! Falta só 1 de vida pro Monstro cair. Clique em "Rolar Dado" e olha o que o Judas vai aprontar!',
     },
     expectedAction: 'ROLL_ATTACK',
     anchorId: 'roll-attack-btn',
@@ -517,8 +517,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'combat_stack',
     title: { en: 'Buy Battery Pack (10¢)', 'pt-BR': 'Compre Pacote de Baterias (10¢)' },
     body: {
-      en: 'With Monstro’s 6¢ you have 11¢ and haven’t shopped this turn! Click "Battery Pack" in Shop Slot 1 — it earns 1 counter every time your turn ends, and spends 2 counters ($) to recharge ALL your items!',
-      'pt-BR': 'Com os 6¢ do Monstro você foi pra 11¢ e ainda pode comprar neste turno! Clique em "Pacote de Baterias" na Loja — ele ganha 1 marcador no fim de cada turno seu, e gasta 2 ($) pra recarregar TODOS os seus itens!',
+      en: 'With Monstro’s 6¢ you have 11¢ and haven’t shopped this turn! Click "Battery Pack" in Shop Slot 1: it earns 1 counter every time your turn ends, and spends 2 counters ($) to recharge ALL your items!',
+      'pt-BR': 'Com os 6¢ do Monstro você foi pra 11¢ e ainda pode comprar neste turno! Clique em "Pacote de Baterias" na Loja: ele ganha 1 marcador no fim de cada turno seu, e gasta 2 ($) pra recarregar TODOS os seus itens!',
     },
     expectedAction: 'BUY_SHOP_SLOT',
     expectedSlot: 0,
@@ -530,22 +530,22 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'combat_stack',
     title: { en: 'End Turn 2 (Battery Pack gets ★ 1)', 'pt-BR': 'Encerre o Turno 2 (Pacote ganha ★ 1)' },
     body: {
-      en: 'Great turn! Click "End Turn" — Battery Pack will gain its 1st counter (★ 1), everyone heals to full, and Cain, Judas, and Maggy take Round 3.',
-      'pt-BR': 'Turno incrível! Clique em "Passar a Vez" — o Pacote de Baterias ganha seu 1º marcador (★ 1), todo mundo cura a vida toda e os outros 3 jogadores fazem a Rodada 3.',
+      en: 'Great turn! Click "End Turn": Battery Pack will gain its 1st counter (★ 1), everyone heals to full, and Cain, Judas, and Maggy take Round 3.',
+      'pt-BR': 'Turno incrível! Clique em "Passar a Vez": o Pacote de Baterias ganha seu 1º marcador (★ 1), todo mundo cura a vida toda e os outros 3 jogadores fazem a Rodada 3.',
     },
     expectedAction: 'END_TURN',
     anchorId: 'end-turn-btn',
     preferredSide: 'top',
   },
 
-  // ================= STAGE 4: TURN 3 — FIZZLE TRICK, EVENTS & DEATH PENALTY =================
+  // ================= STAGE 4: TURN 3 (FIZZLE TRICK, EVENTS & DEATH PENALTY) =================
   {
     id: 'm_t3_loot',
     stage: 'tricks_death',
     title: { en: 'Turn 3: Draw 1 Loot', 'pt-BR': 'Turno 3: Compre 1 Loot' },
     body: {
-      en: 'Cain and Maggy both bought items in Round 3, and your Battery Pack now has ★ 1! Your cards recharged — click the Loot Deck to draw.',
-      'pt-BR': 'Cain e Maggy compraram itens na Rodada 3, e seu Pacote de Baterias agora tem ★ 1! Suas cartas recarregaram — clique no Deck de Loot para comprar.',
+      en: 'Cain and Maggy both bought items in Round 3, and your Battery Pack now has ★ 1! Your cards recharged, so click the Loot Deck to draw.',
+      'pt-BR': 'Cain e Maggy compraram itens na Rodada 3, e seu Pacote de Baterias agora tem ★ 1! Suas cartas recarregaram, então clique no Deck de Loot para comprar.',
     },
     expectedAction: 'LOOT_STEP',
     anchorId: 'loot-deck',
@@ -579,7 +579,7 @@ export const MATCH_STEPS: MatchStep[] = [
   {
     id: 'm_t3_spider_roll_2',
     stage: 'tricks_death',
-    title: { en: 'Roll #2 — Watch your HP!', 'pt-BR': 'Dado #2 — Cuidado com sua vida!' },
+    title: { en: 'Roll #2: Watch your HP!', 'pt-BR': 'Dado #2: Cuidado com sua vida!' },
     body: {
       en: 'Hit (5 + 1 = 6)! Big Spider is at 2/3 HP. Click "Roll Attack D6" again.',
       'pt-BR': 'Acertou (5 + 1 = 6)! A Aranha caiu para 2/3 HP. Clique em "Rolar Dado" de novo.',
@@ -591,10 +591,10 @@ export const MATCH_STEPS: MatchStep[] = [
   {
     id: 'm_t3_spider_roll_3',
     stage: 'tricks_death',
-    title: { en: 'Ouch! You’re at 1 HP — roll again!', 'pt-BR': 'Ai! Você caiu pra 1 de vida — role de novo!' },
+    title: { en: 'Ouch! You’re at 1 HP, roll again!', 'pt-BR': 'Ai! Você caiu pra 1 de vida, role de novo!' },
     body: {
-      en: 'You rolled 1 (+1 = 2 MISS!) and Big Spider hit you for 1 damage — you only have 1 HP left! Click "Roll Attack D6".',
-      'pt-BR': 'Você tirou 1 (+1 = 2 ERRO!) e a Aranha te deu 1 de dano — agora você só tem 1 de vida! Clique em "Rolar Dado".',
+      en: 'You rolled 1 (+1 = 2 MISS!) and Big Spider hit you for 1 damage. You only have 1 HP left! Click "Roll Attack D6".',
+      'pt-BR': 'Você tirou 1 (+1 = 2 ERRO!) e a Aranha te deu 1 de dano. Agora você só tem 1 de vida! Clique em "Rolar Dado".',
     },
     expectedAction: 'ROLL_ATTACK',
     anchorId: 'roll-attack-btn',
@@ -617,8 +617,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'tricks_death',
     title: { en: 'Fatal Miss! Save yourself with Bomb!', 'pt-BR': 'Erro fatal! Salve-se com Bomba!' },
     body: {
-      en: 'Oh no — 2 (+1 = 3 MISS)! If that resolves, you die! Play "Bomb!" right now: it goes on TOP of the Stack and kills Big Spider BEFORE your miss happens!',
-      'pt-BR': 'Eita — 2 (+1 = 3 ERRO)! Se isso resolver, você morre! Jogue "Bomba!" agora: ela vai pro TOPO da Pilha e mata a Aranha ANTES do seu erro acontecer!',
+      en: 'Oh no, 2 (+1 = 3 MISS)! If that resolves, you die! Play "Bomb!" right now: it goes on TOP of the Stack and kills Big Spider BEFORE your miss happens!',
+      'pt-BR': 'Eita, 2 (+1 = 3 ERRO)! Se isso resolver, você morre! Jogue "Bomba!" agora: ela vai pro TOPO da Pilha e mata a Aranha ANTES do seu erro acontecer!',
     },
     expectedAction: 'PLAY_LOOT',
     expectedCardId: 'bomb',
@@ -642,8 +642,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'tricks_death',
     title: { en: 'Bonus Attack: Flip the Monster Deck!', 'pt-BR': 'Ataque Extra: Vire o Deck de Monstros!' },
     body: {
-      en: 'You survived at 1 HP and drew "Soul Heart" from Big Spider! Its card also lets you attack the face-down Monster Deck — click the dark Monster Deck to see what pops out!',
-      'pt-BR': 'Você sobreviveu com 1 de vida e comprou "Coração da alma"! A Aranha também te deu 1 ataque extra no Deck fechado de Monstros — clique no Deck escuro!',
+      en: 'You survived at 1 HP and drew "Soul Heart" from Big Spider! Its card also lets you attack the face-down Monster Deck. Click the dark Monster Deck to see what pops out!',
+      'pt-BR': 'Você sobreviveu com 1 de vida e comprou "Coração da alma"! A Aranha também te deu 1 ataque extra no Deck fechado de Monstros. Clique no Deck escuro!',
     },
     expectedAction: 'ATTACK_MONSTER_DECK',
     anchorId: 'monster-deck',
@@ -654,8 +654,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'tricks_death',
     title: { en: 'Surprise Event: Troll Bombs! (2 damage)', 'pt-BR': 'Evento Surpresa: Bombas Troll! (2 de dano)' },
     body: {
-      en: 'Event cards have no HP — they happen right away and go to the discard pile! Tap Isaac (↷) so you can play "Soul Heart" to block some of that damage.',
-      'pt-BR': 'Cartas de Evento não têm vida — elas ativam na hora e vão pro descarte! Vire o Isaac (↷) pra poder jogar "Coração da alma" e bloquear parte desse dano.',
+      en: 'Event cards have no HP: they happen right away and go to the discard pile! Tap Isaac (↷) so you can play "Soul Heart" to block some of that damage.',
+      'pt-BR': 'Cartas de Evento não têm vida: elas ativam na hora e vão pro descarte! Vire o Isaac (↷) pra poder jogar "Coração da alma" e bloquear parte desse dano.',
     },
     expectedAction: 'TAP_CHARACTER',
     anchorId: 'player-character',
@@ -666,8 +666,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'tricks_death',
     title: { en: 'Block 1 damage with Soul Heart', 'pt-BR': 'Bloqueie 1 de dano com Coração da alma' },
     body: {
-      en: 'Click "Soul Heart"! It prevents 1 of the 2 damage. Because you only had 1 HP left, the other 1 damage still knocks you out — let’s learn what happens when you die!',
-      'pt-BR': 'Clique em "Coração da alma"! Ele bloqueia 1 dos 2 de dano. Como você só tinha 1 de vida, o outro 1 ainda te derruba — vamos ver como funciona a Morte!',
+      en: 'Click "Soul Heart"! It prevents 1 of the 2 damage. Because you only had 1 HP left, the other 1 damage still knocks you out. Let’s learn what happens when you die!',
+      'pt-BR': 'Clique em "Coração da alma"! Ele bloqueia 1 dos 2 de dano. Como você só tinha 1 de vida, o outro 1 ainda te derruba. Vamos ver como funciona a Morte!',
     },
     expectedAction: 'PLAY_LOOT',
     expectedCardId: 'soul_heart',
@@ -683,8 +683,8 @@ export const MATCH_STEPS: MatchStep[] = [
       'pt-BR': 'Ao morrer, você: 1) destrói 1 item não-Eterno, 2) descarta 1 Loot, 3) perde 1¢ e 4) vira seus itens de ↷. O D6 é ETERNO (intocável!), então clique em "Carne!" para sacrificá-la.',
     },
     tip: {
-      en: 'Dying on your turn ends your turn right away — Battery Pack gains ★ 2, and EVERYONE heals back to full HP!',
-      'pt-BR': 'Morrer no seu turno encerra sua vez na hora — o Pacote de Baterias ganha ★ 2 e TODO MUNDO volta com a vida cheia!',
+      en: 'Dying on your turn ends your turn right away: Battery Pack gains ★ 2, and EVERYONE heals back to full HP!',
+      'pt-BR': 'Morrer no seu turno encerra sua vez na hora: o Pacote de Baterias ganha ★ 2 e TODO MUNDO volta com a vida cheia!',
     },
     expectedAction: 'CHOOSE_DEATH_PENALTY',
     expectedCardId: 'meat',
@@ -692,7 +692,7 @@ export const MATCH_STEPS: MatchStep[] = [
     preferredSide: 'top',
   },
 
-  // ================= STAGE 5: TURN 4 — COVERED, ROOMS, TRINKETS, CURSES, BARTER & BONUS SOUL =================
+  // ================= STAGE 5: TURN 4 (COVERED, ROOMS, TRINKETS, CURSES, BARTER & BONUS SOUL) =================
   {
     id: 'm_t4_loot',
     stage: 'advanced',
@@ -710,8 +710,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'advanced',
     title: { en: 'Use the Room: Eternal Chest ($)', 'pt-BR': 'Use a Sala: Baú Eterno ($)' },
     body: {
-      en: 'Room cards change the rules for whoever’s turn it is! "Eternal Chest" says: discard 1 Loot card and roll — on 6, gain +1 Treasure AND Loot 1! Click the Room card.',
-      'pt-BR': 'Cartas de Sala dão efeitos especiais pro jogador da vez! O "Baú Eterno" diz: descarte 1 carta de Loot e role — no 6, ganha +1 Tesouro E 1 Loot! Clique na Sala.',
+      en: 'Room cards change the rules for whoever’s turn it is! "Eternal Chest" says: discard 1 Loot card and roll; on 6, gain +1 Treasure AND Loot 1! Click the Room card.',
+      'pt-BR': 'Cartas de Sala dão efeitos especiais pro jogador da vez! O "Baú Eterno" diz: descarte 1 carta de Loot e role; no 6, ganha +1 Tesouro E 1 Loot! Clique na Sala.',
     },
     expectedAction: 'ACTIVATE_ROOM',
     anchorId: 'room-slot',
@@ -748,8 +748,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'advanced',
     title: { en: 'Roll 2+ to defeat Fly!', 'pt-BR': 'Tire 2+ para derrotar a Mosca!' },
     body: {
-      en: 'Click "Roll Attack D6" — anything except 1 beats Fly!',
-      'pt-BR': 'Clique em "Rolar Dado" — qualquer número menos 1 vence a Mosca!',
+      en: 'Click "Roll Attack D6". Anything except 1 beats Fly!',
+      'pt-BR': 'Clique em "Rolar Dado". Qualquer número menos 1 vence a Mosca!',
     },
     expectedAction: 'ROLL_ATTACK',
     anchorId: 'roll-attack-btn',
@@ -760,8 +760,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'advanced',
     title: { en: 'Curse revealed! Pick a victim', 'pt-BR': 'Saiu uma Maldição! Escolha o alvo' },
     body: {
-      en: 'Fly gave you 2¢ (1¢ + 1¢ Counterfeit Penny!) and refilling its spot flipped "Curse of Greed"! The active player chooses who gets a Curse — send it to Judas (he’ll lose 4¢ every turn until he dies)!',
-      'pt-BR': 'A Mosca deu 2¢ (1¢ + 1¢ da Moeda falsificada!) e ao repor o espaço saiu "Maldição da Ganância"! Quem está na vez escolhe a vítima — mande pro Judas (ele perde 4¢ todo turno até morrer)!',
+      en: 'Fly gave you 2¢ (1¢ + 1¢ Counterfeit Penny!) and refilling its spot flipped "Curse of Greed"! The active player chooses who gets a Curse. Send it to Judas (he’ll lose 4¢ every turn until he dies)!',
+      'pt-BR': 'A Mosca deu 2¢ (1¢ + 1¢ da Moeda falsificada!) e ao repor o espaço saiu "Maldição da Ganância"! Quem está na vez escolhe a vítima. Mande pro Judas (ele perde 4¢ todo turno até morrer)!',
     },
     expectedAction: 'ASSIGN_CURSE',
     anchorId: 'seat-judas',
@@ -772,8 +772,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'advanced',
     title: { en: 'Activate Guppy’s Head (↷)', 'pt-BR': 'Ative a Cabeça do Guppy (↷)' },
     body: {
-      en: 'Click "Guppy’s Head" — it forces a chosen player to give you 1 Loot card! Watch Judas try to bribe you…',
-      'pt-BR': 'Clique na "Cabeça do Guppy" — ela faz um jogador escolhido te dar 1 carta de Loot! Olha o Judas tentando te subornar…',
+      en: 'Click "Guppy’s Head": it forces a chosen player to give you 1 Loot card! Watch Judas try to bribe you…',
+      'pt-BR': 'Clique na "Cabeça do Guppy": ela faz um jogador escolhido te dar 1 carta de Loot! Olha o Judas tentando te subornar…',
     },
     expectedAction: 'ACTIVATE_ITEM',
     expectedCardId: 'guppys_head',
@@ -822,8 +822,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'advanced',
     title: { en: 'Claim Soul of Guppy (Soul #2!)', 'pt-BR': 'Pegue a Alma do Guppy (Alma #2!)' },
     body: {
-      en: 'Click the glowing "Soul of Guppy"! Bonus Souls go to the FIRST player who meets their goal — and you keep it even if you lose your Guppy items later.',
-      'pt-BR': 'Clique na "Alma do Guppy" brilhando! Almas Bônus vão pro PRIMEIRO jogador que cumprir o objetivo — e continuam suas mesmo se perder os itens depois.',
+      en: 'Click the glowing "Soul of Guppy"! Bonus Souls go to the FIRST player who meets their goal, and you keep it even if you lose your Guppy items later.',
+      'pt-BR': 'Clique na "Alma do Guppy" brilhando! Almas Bônus vão pro PRIMEIRO jogador que cumprir o objetivo, e continuam suas mesmo se perder os itens depois.',
     },
     expectedAction: 'CLAIM_BONUS_SOUL',
     expectedCardId: 'soul_of_guppy',
@@ -843,7 +843,7 @@ export const MATCH_STEPS: MatchStep[] = [
     preferredSide: 'left',
   },
 
-  // ================= STAGE 6: TURN 5 — PAID ($) COMBO, 4 SOULS & VICTORY! =================
+  // ================= STAGE 6: TURN 5 (PAID ($) COMBO, 4 SOULS & VICTORY!) =================
   {
     id: 'm_t5_loot',
     stage: 'victory',
@@ -861,8 +861,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'victory',
     title: { en: 'Play A Nickel! (+6¢ with Counterfeit Penny)', 'pt-BR': 'Jogue 5 centavos! (+6¢ com Moeda falsificada)' },
     body: {
-      en: 'You drew "A Nickel!" (5¢). With Counterfeit Penny, gaining coins from the game gives +1¢ extra — click it to jump from 5¢ to 11¢!',
-      'pt-BR': 'Você comprou "5 centavos!". Com a Moeda falsificada, ganhar moedas do jogo dá +1¢ extra — clique nela para subir de 5¢ para 11¢!',
+      en: 'You drew "A Nickel!" (5¢). With Counterfeit Penny, gaining coins from the game gives +1¢ extra. Click it to jump from 5¢ to 11¢!',
+      'pt-BR': 'Você comprou "5 centavos!". Com a Moeda falsificada, ganhar moedas do jogo dá +1¢ extra. Clique nela para subir de 5¢ para 11¢!',
     },
     expectedAction: 'PLAY_LOOT',
     expectedCardId: 'cents_5',
@@ -874,8 +874,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'victory',
     title: { en: 'Buy Mr. Boom (10¢)!', 'pt-BR': 'Compre Mr. Boom (10¢)!' },
     body: {
-      en: 'Click "Mr. Boom" in the Shop! It lets you tap (↷) to deal 1 damage to any monster — perfect for weakening The Duke of Flies!',
-      'pt-BR': 'Clique em "Mr. Boom" na Loja! Você pode virar ele (↷) para causar 1 de dano em um monstro — perfeito pra enfraquecer O Duque das Moscas!',
+      en: 'Click "Mr. Boom" in the Shop! It lets you tap (↷) to deal 1 damage to any monster, perfect for weakening The Duke of Flies!',
+      'pt-BR': 'Clique em "Mr. Boom" na Loja! Você pode virar ele (↷) para causar 1 de dano em um monstro, perfeito pra enfraquecer O Duque das Moscas!',
     },
     expectedAction: 'BUY_SHOP_SLOT',
     expectedSlot: 1,
@@ -900,8 +900,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'victory',
     title: { en: 'Use Paid ($) Battery Pack (★ 3)!', 'pt-BR': 'Use o Item Pago ($) Pacote de Baterias!' },
     body: {
-      en: 'Battery Pack now has 3 counters (★ 3) earned across your turns! Click it to pay 2 counters ($) — Paid ($) abilities don’t need tapping (and even work while sideways!) and recharge ALL your items!',
-      'pt-BR': 'O Pacote de Baterias juntou 3 marcadores (★ 3) nos seus turnos! Clique nele pra gastar 2 marcadores ($) — habilidades Pagas ($) não precisam estar em pé e recarregam TODOS os seus itens!',
+      en: 'Battery Pack now has 3 counters (★ 3) earned across your turns! Click it to pay 2 counters ($): Paid ($) abilities don’t need tapping (and even work while sideways!) and recharge ALL your items!',
+      'pt-BR': 'O Pacote de Baterias juntou 3 marcadores (★ 3) nos seus turnos! Clique nele pra gastar 2 marcadores ($): habilidades Pagas ($) não precisam estar em pé e recarregam TODOS os seus itens!',
     },
     expectedAction: 'ACTIVATE_PAID_ITEM',
     expectedCardId: 'battery_pack',
@@ -926,8 +926,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'victory',
     title: { en: 'Use Guppy’s Head on Maggy', 'pt-BR': 'Use Cabeça do Guppy na Maggy' },
     body: {
-      en: 'Before attacking, click "Guppy’s Head" to take Maggy’s last card from her hand — you’re about to get a huge surprise!',
-      'pt-BR': 'Antes de atacar, clique na "Cabeça do Guppy" para pegar a última carta da mão da Maggy — vem uma surpresa gigante aí!',
+      en: 'Before attacking, click "Guppy’s Head" to take Maggy’s last card from her hand. You’re about to get a huge surprise!',
+      'pt-BR': 'Antes de atacar, clique na "Cabeça do Guppy" para pegar a última carta da mão da Maggy. Vem uma surpresa gigante aí!',
     },
     expectedAction: 'ACTIVATE_ITEM',
     expectedCardId: 'guppys_head',
@@ -939,8 +939,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'victory',
     title: { en: 'You stole The Lost Soul!!', 'pt-BR': 'Você pegou a Alma Perdida!!' },
     body: {
-      en: 'Maggy was hiding "The Lost Soul" — a rare Loot card that becomes a Soul immediately when played! Tap Isaac (↷) to play it right now!',
-      'pt-BR': 'A Maggy estava escondendo a "Alma Perdida" — uma carta rara de Loot que vira uma Alma na hora em que é jogada! Vire o Isaac (↷) pra jogar ela agora!',
+      en: 'Maggy was hiding "The Lost Soul", a rare Loot card that becomes a Soul immediately when played! Tap Isaac (↷) to play it right now!',
+      'pt-BR': 'A Maggy estava escondendo a "Alma Perdida", uma carta rara de Loot que vira uma Alma na hora em que é jogada! Vire o Isaac (↷) pra jogar ela agora!',
     },
     expectedAction: 'TAP_CHARACTER',
     anchorId: 'player-character',
@@ -987,7 +987,7 @@ export const MATCH_STEPS: MatchStep[] = [
   {
     id: 'm_t5_duke_roll_2',
     stage: 'victory',
-    title: { en: '1 HP left — roll for the WIN!', 'pt-BR': 'Falta 1 de vida — role pela VITÓRIA!' },
+    title: { en: '1 HP left: roll for the WIN!', 'pt-BR': 'Falta 1 de vida: role pela VITÓRIA!' },
     body: {
       en: 'Hit (5)! The Duke is down to 1/4 HP. Click "Roll Attack D6" for the winning blow!',
       'pt-BR': 'Acertou (5)! O Duque caiu pra 1/4 HP. Clique em "Rolar Dado" para o golpe da vitória!',
@@ -1001,8 +1001,8 @@ export const MATCH_STEPS: MatchStep[] = [
     stage: 'victory',
     title: { en: 'Rolled 1! Use Isaac’s Blessing Room to win!', 'pt-BR': 'Tirou 1! Use a Sala Bênção do Isaac para vencer!' },
     body: {
-      en: 'Whoa — you rolled a 1! Good thing you swapped the Room last turn: "Isaac’s Blessing" lets you reroll any 1 or 6! Click the Room card to reroll and claim Soul #4!',
-      'pt-BR': 'Uau — tirou 1! Que sorte ter trocado a Sala no turno passado: "Bênção do Isaac" deixa rerolar qualquer 1 ou 6! Clique na Sala para rerolar e conquistar a Alma #4!',
+      en: 'Whoa, you rolled a 1! Good thing you swapped the Room last turn: "Isaac’s Blessing" lets you reroll any 1 or 6! Click the Room card to reroll and claim Soul #4!',
+      'pt-BR': 'Uau, tirou 1! Que sorte ter trocado a Sala no turno passado: "Bênção do Isaac" deixa rerolar qualquer 1 ou 6! Clique na Sala para rerolar e conquistar a Alma #4!',
     },
     tip: {
       en: 'The instant any player reaches 4 Souls, the game ends immediately!',
@@ -1183,8 +1183,8 @@ export function executeMatchStep(
         controller: 'player',
         title: { en: 'Attack Roll vs Gaper', 'pt-BR': 'Dado de Ataque vs Gaper' },
         description: {
-          en: 'Rolled 2 (+1 Meat! = 3 — misses 4+!). Waiting on the Stack.',
-          'pt-BR': 'Tirou 2 (+1 Carne! = 3 — erra 4+!). Esperando na Pilha.',
+          en: 'Rolled 2 (+1 Meat! = 3, misses 4+!). Waiting on the Stack.',
+          'pt-BR': 'Tirou 2 (+1 Carne! = 3, erra 4+!). Esperando na Pilha.',
         },
         diceValue: 2,
         diceStep: 3,
@@ -1265,8 +1265,8 @@ export function executeMatchStep(
       board.seats.maggy.coins = 9;
       board.lootDeckCount -= 1;
       board.seats.maggy.speech = {
-        en: 'Up to 9¢ — almost ready to shop! Your turn, Isaac.',
-        'pt-BR': 'Cheguei em 9¢ — quase na Loja! Sua vez, Isaac.',
+        en: 'Up to 9¢, almost ready to shop! Your turn, Isaac.',
+        'pt-BR': 'Cheguei em 9¢, quase na Loja! Sua vez, Isaac.',
       };
       healAll(board); // Guarantees Monstro is 4/4 HP and Cain is 2/2 HP!
       board.activeSeat = 'player';
@@ -1275,8 +1275,8 @@ export function executeMatchStep(
       pushLog(
         board,
         'info',
-        'Round 2: Cain attacked Monstro and died — at end of Cain’s turn, Monstro healed back to full 4/4 HP!',
-        'Rodada 2: Cain atacou Monstro e morreu — no fim do turno do Cain, o Monstro curou de volta para 4/4 HP!'
+        'Round 2: Cain attacked Monstro and died. At end of Cain’s turn, Monstro healed back to full 4/4 HP!',
+        'Rodada 2: Cain atacou Monstro e morreu. No fim do turno do Cain, o Monstro curou de volta para 4/4 HP!'
       );
       return { board, completed: true };
     }
@@ -1404,8 +1404,8 @@ export function executeMatchStep(
       pushLog(
         board,
         'soul',
-        'Butter Bean! canceled Book of Belial — Monstro defeated (+6¢ → 11¢, Soul #1)! Duke of Flies entered Slot 2.',
-        'Feijão Branco! cancelou o livro — Monstro derrotado (+6¢ → 11¢, Alma #1)! O Duque das Moscas entrou no Espaço 2.'
+        'Butter Bean! canceled Book of Belial: Monstro defeated (+6¢ → 11¢, Soul #1)! Duke of Flies entered Slot 2.',
+        'Feijão Branco! cancelou o livro: Monstro derrotado (+6¢ → 11¢, Alma #1)! O Duque das Moscas entrou no Espaço 2.'
       );
       return { board, completed: true };
 
@@ -1566,8 +1566,8 @@ export function executeMatchStep(
       pushLog(
         board,
         'action',
-        'Bomb! killed Big Spider — fatal miss FIZZLED! Reward: Loot 1 (Soul Heart) + Bonus Monster Deck attack!',
-        'Bomba! matou Aranha Grande — erro fatal CANCELADO (Fizzle)! Recompensa: 1 Loot (Coração da alma) + ataque extra no Deck!'
+        'Bomb! killed Big Spider: fatal miss FIZZLED! Reward: Loot 1 (Soul Heart) + Bonus Monster Deck attack!',
+        'Bomba! matou Aranha Grande: erro fatal CANCELADO (Fizzle)! Recompensa: 1 Loot (Coração da alma) + ataque extra no Deck!'
       );
       return { board, completed: true };
 
@@ -1712,8 +1712,8 @@ export function executeMatchStep(
       pushLog(
         board,
         'combat',
-        'Rolled 4 — Fly squashed (+2¢ with Counterfeit Penny)! Slot 1 flipped Curse of Greed!',
-        'Tirou 4 — Mosca derrotada (+2¢ com Moeda falsificada)! Espaço 1 revelou Maldição da Ganância!'
+        'Rolled 4: Fly squashed (+2¢ with Counterfeit Penny)! Slot 1 flipped Curse of Greed!',
+        'Tirou 4: Mosca derrotada (+2¢ com Moeda falsificada)! Espaço 1 revelou Maldição da Ganância!'
       );
       return { board, completed: true };
 
@@ -1768,8 +1768,8 @@ export function executeMatchStep(
       pushLog(
         board,
         'info',
-        'Barter closed off-stack (+3¢ from Judas — no Counterfeit Penny bonus). Took Guppy’s Hairball from Maggy!',
-        'Barganha fechada fora da pilha (+3¢ do Judas — sem bônus da Moeda falsificada). Pegou Bola de pelo do guppy da Maggy!'
+        'Barter closed off-stack (+3¢ from Judas, no Counterfeit Penny bonus). Took Guppy’s Hairball from Maggy!',
+        'Barganha fechada fora da pilha (+3¢ do Judas, sem bônus da Moeda falsificada). Pegou Bola de pelo do guppy da Maggy!'
       );
       return { board, completed: true };
 
@@ -1784,7 +1784,7 @@ export function executeMatchStep(
       board.seats.player.hand = board.seats.player.hand.filter((c) => c.cardId !== 'guppys_hairball');
       board.seats.player.lootPlaysLeft = 0;
       board.seats.player.items.push(inst('guppys_hairball')); // index 4
-      pushLog(board, 'soul', '2/2 Guppy items in play — Soul of Guppy unlocked!', '2/2 itens Guppy em jogo — Alma do Guppy liberada!');
+      pushLog(board, 'soul', '2/2 Guppy items in play: Soul of Guppy unlocked!', '2/2 itens Guppy em jogo: Alma do Guppy liberada!');
       return { board, completed: true };
 
     case 'm_t4_claim_guppy': {
@@ -1815,8 +1815,8 @@ export function executeMatchStep(
       board.seats.cain.coins += 3;
       board.lootDeckCount -= 1;
       board.seats.cain.speech = {
-        en: 'Killed Gaper (+3¢) — uncovered The Duke of Flies underneath!',
-        'pt-BR': 'Matei o Gaper (+3¢) — descobri O Duque das Moscas que estava embaixo!',
+        en: 'Killed Gaper (+3¢) and uncovered The Duke of Flies underneath!',
+        'pt-BR': 'Matei o Gaper (+3¢) e descobri O Duque das Moscas que estava embaixo!',
       };
       // Judas loses 4¢ to Curse of Greed (5 -> 1¢)!
       board.seats.judas.coins = Math.max(0, board.seats.judas.coins - 4);
@@ -1844,7 +1844,7 @@ export function executeMatchStep(
       return { board, completed: true };
     }
 
-    // ============ STAGE 6: TURN 5 — VICTORY! ============
+    // ============ STAGE 6: TURN 5 (VICTORY!) ============
     case 'm_t5_loot':
       play(() => sfx.cardPlay());
       board.lootDeckCount -= 1;
@@ -1926,8 +1926,8 @@ export function executeMatchStep(
       board.seats.maggy.hand = board.seats.maggy.hand.filter((c) => c.cardId !== 'the_lost_soul');
       board.seats.player.hand.push(inst('the_lost_soul'));
       board.seats.maggy.speech = {
-        en: 'NOOO! That was my last card — The Lost Soul!!',
-        'pt-BR': 'NÃÃÃO! Era minha última carta — a Alma Perdida!!',
+        en: 'NOOO! That was my last card: The Lost Soul!!',
+        'pt-BR': 'NÃÃÃO! Era minha última carta: a Alma Perdida!!',
       };
       pushLog(
         board,
@@ -1980,8 +1980,8 @@ export function executeMatchStep(
         controller: 'player',
         title: { en: 'Attack Roll vs The Duke of Flies', 'pt-BR': 'Dado de Ataque vs O Duque' },
         description: {
-          en: 'Rolled 1 (MISS!) — Isaac’s Blessing Room lets you reroll 1 or 6!',
-          'pt-BR': 'Tirou 1 (ERRO!) — a Sala Bênção do Isaac deixa rerolar 1 ou 6!',
+          en: 'Rolled 1 (MISS!). Isaac’s Blessing Room lets you reroll 1 or 6!',
+          'pt-BR': 'Tirou 1 (ERRO!). A Sala Bênção do Isaac deixa rerolar 1 ou 6!',
         },
         diceValue: 1,
         diceStep: 3,
@@ -2002,8 +2002,8 @@ export function executeMatchStep(
       pushLog(
         board,
         'soul',
-        'Isaac’s Blessing rerolled 1 → 5 (HIT!) — The Duke of Flies defeated (4/4 Souls)! YOU WIN!',
-        'Bênção do Isaac rerolou 1 → 5 (ACERTO!) — O Duque das Moscas derrotado (4/4 Almas)! VOCÊ VENCEU!'
+        'Isaac’s Blessing rerolled 1 → 5 (HIT!): The Duke of Flies defeated (4/4 Souls)! YOU WIN!',
+        'Bênção do Isaac rerolou 1 → 5 (ACERTO!): O Duque das Moscas derrotado (4/4 Almas)! VOCÊ VENCEU!'
       );
       return { board, completed: true };
 

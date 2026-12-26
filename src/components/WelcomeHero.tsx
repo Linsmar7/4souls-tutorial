@@ -25,6 +25,7 @@ export const WelcomeHero: React.FC<WelcomeHeroProps> = ({
     <div className="max-w-5xl mx-auto px-4 py-8 sm:py-14 flex flex-col items-center justify-center min-h-[calc(100vh-115px)]">
       <div className="parchment-panel rounded-3xl p-6 sm:p-10 text-[#1a110d] w-full">
         <div className="grid lg:grid-cols-12 gap-8 items-center">
+          {/* Left: Short, human pitch + Play CTA */}
           <div className="lg:col-span-7 space-y-5">
             <h1 className="isaac-title text-3xl sm:text-5xl leading-[1.08]">
               THE BINDING OF ISAAC:
@@ -59,6 +60,7 @@ export const WelcomeHero: React.FC<WelcomeHeroProps> = ({
               </button>
             </div>
 
+            {/* Subtle quick-jump pills so returning players can skip directly to any part */}
             <div className="pt-3 border-t border-[#1a110d]/15 space-y-2">
               <span className="text-xs font-isaac font-bold text-[#5e3d26] block">
                 {t(UI.jumpToLabel, lang)}
@@ -78,6 +80,7 @@ export const WelcomeHero: React.FC<WelcomeHeroProps> = ({
             </div>
           </div>
 
+          {/* Right: Real Four Souls Cards Fan */}
           <div className="lg:col-span-5 flex items-center justify-center py-2">
             <div className="relative flex items-center justify-center">
               <div className="-rotate-12 translate-x-7 translate-y-4">
